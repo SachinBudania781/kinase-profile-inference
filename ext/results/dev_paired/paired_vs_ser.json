@@ -1,0 +1,394 @@
+{
+  "AlignedAddAudit": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 1.248638860486345,
+    "ci95": [
+      -3.5255594542695126,
+      4.331512703165429
+    ],
+    "p": 0.5906999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 2.989047275056003,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 0.2476926693942122,
+      "DuongLy2016_multi_kinase": -2.7488005611223603,
+      "Estevam2025_MET": -2.357468671702815,
+      "Jung2025_ABL1": 0.8762938228751869,
+      "KiRHub2026_multi_kinase": -1.2944962036604704,
+      "Lee2026_EGFR": -1.7014316578483326,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": 20.288595457375393,
+      "OKL2026_multi_kinase": -4.941670599398449,
+      "Oh2026_ALK": 0.8098443637636444,
+      "Robichaux2021_EGFR": 3.30782998518744
+    }
+  },
+  "CovarianceLocalMedian": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 0.7224325475488154,
+    "ci95": [
+      -1.8994262330782803,
+      1.9099294715701722
+    ],
+    "p": 0.3830999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 3.515253587993533,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 0.038698876350801825,
+      "DuongLy2016_multi_kinase": -1.6821602745352955,
+      "Estevam2025_MET": -0.009628547666959975,
+      "Jung2025_ABL1": 0.390453926820983,
+      "KiRHub2026_multi_kinase": 0.722069265722519,
+      "Lee2026_EGFR": -0.22847429350593196,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": 0.6601614482564251,
+      "OKL2026_multi_kinase": 0.27458237532836094,
+      "Oh2026_ALK": 2.2443780491912344,
+      "Robichaux2021_EGFR": 4.814244649526017
+    }
+  },
+  "GP": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 1.4671637650267746,
+    "ci95": [
+      -0.9296887722001587,
+      2.827338993967165
+    ],
+    "p": 0.0856999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 2.770522370515574,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 4.202260664008939,
+      "DuongLy2016_multi_kinase": -2.6896390098331704,
+      "Estevam2025_MET": 14.364738460151479,
+      "Jung2025_ABL1": 2.569253588348782,
+      "KiRHub2026_multi_kinase": 3.315478433350421,
+      "Lee2026_EGFR": -0.011767449370046368,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": -4.507228248237124,
+      "OKL2026_multi_kinase": -3.6976303177399252,
+      "Oh2026_ALK": 0.7404890263834463,
+      "Robichaux2021_EGFR": 0.38568250320494
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP"
+    ],
+    "holm_threshold": 0.05,
+    "holm_reject": false
+  },
+  "KNN": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 4.066063650474943,
+    "ci95": [
+      0.5175968459531667,
+      5.732484113622634
+    ],
+    "p": 0.0102999900009999,
+    "reading": "SER better",
+    "method_gain_vs_xgboost": 0.17162248506740455,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 2.0870161251607846,
+      "DuongLy2016_multi_kinase": -3.8922339692754306,
+      "Estevam2025_MET": 2.444720176030364,
+      "Jung2025_ABL1": 3.4082777707605576,
+      "KiRHub2026_multi_kinase": 1.9324561836673206,
+      "Lee2026_EGFR": 2.7969725167836423,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": -4.506786518785805,
+      "OKL2026_multi_kinase": 0.4961225593258467,
+      "Oh2026_ALK": 2.943539829823181,
+      "Robichaux2021_EGFR": 32.95055183125897
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP"
+    ],
+    "holm_threshold": 0.016666666666666666,
+    "holm_reject": true
+  },
+  "NestedAligned": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 1.33573256628586,
+    "ci95": [
+      -3.470246870602802,
+      4.466958453432357
+    ],
+    "p": 0.5746999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 2.9019535692564875,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 0.13220821789749193,
+      "DuongLy2016_multi_kinase": -2.917728229983693,
+      "Estevam2025_MET": -2.2517371193413886,
+      "Jung2025_ABL1": 1.5023300595322167,
+      "KiRHub2026_multi_kinase": -1.2962375963427135,
+      "Lee2026_EGFR": -1.4525571337094472,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": 20.791027683453564,
+      "OKL2026_multi_kinase": -5.056210333019994,
+      "Oh2026_ALK": 0.9855725973504166,
+      "Robichaux2021_EGFR": 2.9206575170221454
+    }
+  },
+  "QueryMedian": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 62.072532610004416,
+    "ci95": [
+      59.14369050667348,
+      67.44364154594989
+    ],
+    "p": 9.999000099990002e-05,
+    "reading": "SER better",
+    "method_gain_vs_xgboost": -57.834846474462076,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 49.7251500658707,
+      "DuongLy2016_multi_kinase": 3.7709109760835977,
+      "Estevam2025_MET": 332.0546608299306,
+      "Jung2025_ABL1": 98.49629800305782,
+      "KiRHub2026_multi_kinase": 7.059889489694525,
+      "Lee2026_EGFR": 55.47331126129777,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": -2.7720658782337146,
+      "OKL2026_multi_kinase": 0.7869517421531689,
+      "Oh2026_ALK": 36.044006759834616,
+      "Robichaux2021_EGFR": 40.08621285035515
+    }
+  },
+  "RidgeSupports": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 2.516241226081582,
+    "ci95": [
+      -1.0279060138859797,
+      3.983865729790038
+    ],
+    "p": 0.0740999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 1.7214449094607658,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 3.925375866456165,
+      "DuongLy2016_multi_kinase": -2.2774562732091557,
+      "Estevam2025_MET": 16.431814537962964,
+      "Jung2025_ABL1": 3.5714436660784274,
+      "KiRHub2026_multi_kinase": 5.084438934044172,
+      "Lee2026_EGFR": 1.3928073742954719,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": -1.6159038996005755,
+      "OKL2026_multi_kinase": -3.019796849422378,
+      "Oh2026_ALK": -0.19094057867176017,
+      "Robichaux2021_EGFR": 1.8606294828824907
+    }
+  },
+  "RidgeTuned": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 2.879989101569347,
+    "ci95": [
+      -0.8121962265587575,
+      4.278872553091803
+    ],
+    "p": 0.0720999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 1.3576970339730015,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 3.9488965094261075,
+      "DuongLy2016_multi_kinase": -1.5572863802891685,
+      "Estevam2025_MET": 16.866230505789034,
+      "Jung2025_ABL1": 3.6016075309916857,
+      "KiRHub2026_multi_kinase": 5.018114682151615,
+      "Lee2026_EGFR": 1.3838227136808259,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": -1.7891429205931377,
+      "OKL2026_multi_kinase": -1.8437979719117727,
+      "Oh2026_ALK": -0.1478029898723776,
+      "Robichaux2021_EGFR": 3.319249336320656
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP"
+    ],
+    "holm_threshold": 0.025,
+    "holm_reject": false
+  },
+  "SAER-7g": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 1.322091572653529,
+    "ci95": [
+      -2.965166718062089,
+      4.979552125734733
+    ],
+    "p": 0.6058999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 2.9155945628888196,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 0.5376921064380327,
+      "DuongLy2016_multi_kinase": -2.5097148228429784,
+      "Estevam2025_MET": 0.24070905280184363,
+      "Jung2025_ABL1": 1.206929062278979,
+      "KiRHub2026_multi_kinase": -0.10834108471556192,
+      "Lee2026_EGFR": -1.8329665899878744,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": 15.084915986158375,
+      "OKL2026_multi_kinase": -3.675410730645961,
+      "Oh2026_ALK": 0.6906328046785561,
+      "Robichaux2021_EGFR": 3.5864699423718776
+    }
+  },
+  "SoftImpute": {
+    "available": true,
+    "studies": [
+      "Chakraborty2024_SRC",
+      "DuongLy2016_multi_kinase",
+      "Estevam2025_MET",
+      "Jung2025_ABL1",
+      "KiRHub2026_multi_kinase",
+      "Lee2026_EGFR",
+      "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "OKL2026_multi_kinase",
+      "Oh2026_ALK",
+      "Robichaux2021_EGFR"
+    ],
+    "ser_minus_method": 7.588193383745585,
+    "ci95": [
+      2.919796151164296,
+      9.815708062955377
+    ],
+    "p": 9.999000099990002e-05,
+    "reading": "SER better",
+    "method_gain_vs_xgboost": -3.350507248203237,
+    "ser_gain_vs_xgboost": 4.237686135542349,
+    "per_study_ser_minus_method": {
+      "Chakraborty2024_SRC": 10.664125136923612,
+      "DuongLy2016_multi_kinase": -1.3097384355405168,
+      "Estevam2025_MET": 28.376193716433804,
+      "Jung2025_ABL1": 16.393513192317275,
+      "KiRHub2026_multi_kinase": 8.388251145387994,
+      "Lee2026_EGFR": 8.245706088823873,
+      "Nakamura2021_FGFR1_FGFR2_FGFR3": -3.1708060729119425,
+      "OKL2026_multi_kinase": 0.5801668250048984,
+      "Oh2026_ALK": 5.0165720896529775,
+      "Robichaux2021_EGFR": 2.697950151363873
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP"
+    ],
+    "holm_threshold": 0.0125,
+    "holm_reject": true
+  }
+}

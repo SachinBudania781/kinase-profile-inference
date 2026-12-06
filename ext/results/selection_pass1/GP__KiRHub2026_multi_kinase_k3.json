@@ -1,0 +1,209 @@
+{
+ "panel": "KiRHub2026_multi_kinase",
+ "k": 3,
+ "method": "GP",
+ "episodes_total": 18840,
+ "episodes_sampled": 3000,
+ "sample_ids_sha256": "3898728feeeb95ae6a0c4dd657440aef11bb17133bf0ae17cbc653e27b607930",
+ "mae_xgboost": 20.606638295562743,
+ "references": {
+  "SER": {
+   "mae": 18.86601963808541,
+   "mae_xgboost_same_episodes": 20.606638295562743,
+   "n": 3000
+  },
+  "RidgeSupports": {
+   "mae": 19.850292801300423,
+   "mae_xgboost_same_episodes": 20.606638295562743,
+   "n": 3000
+  },
+  "QueryMedian": {
+   "mae": 20.258960000000002,
+   "mae_xgboost_same_episodes": 20.606638295562743,
+   "n": 3000
+  }
+ },
+ "settings": [
+  {
+   "setting": {
+    "length": 0.5,
+    "noise": 0.05,
+    "linear": 0.0
+   },
+   "mae": 20.02614935710832,
+   "gain": 2.816999697516989,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 0.5,
+    "noise": 0.05,
+    "linear": 1.0
+   },
+   "mae": 20.11690727408538,
+   "gain": 2.3765692125668827,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 0.5,
+    "noise": 0.2,
+    "linear": 0.0
+   },
+   "mae": 19.650178474984376,
+   "gain": 4.641513122420956,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 0.5,
+    "noise": 0.2,
+    "linear": 1.0
+   },
+   "mae": 19.711783917463173,
+   "gain": 4.342553915221874,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 0.5,
+    "noise": 0.5,
+    "linear": 0.0
+   },
+   "mae": 19.485320501968133,
+   "gain": 5.441536739333484,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 0.5,
+    "noise": 0.5,
+    "linear": 1.0
+   },
+   "mae": 19.51603110640489,
+   "gain": 5.29250416062622,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 1.0,
+    "noise": 0.05,
+    "linear": 0.0
+   },
+   "mae": 19.62404162361307,
+   "gain": 4.76835016879612,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 1.0,
+    "noise": 0.05,
+    "linear": 1.0
+   },
+   "mae": 19.748846622960286,
+   "gain": 4.162695827912725,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 1.0,
+    "noise": 0.2,
+    "linear": 0.0
+   },
+   "mae": 19.43654516855799,
+   "gain": 5.678233927446133,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 1.0,
+    "noise": 0.2,
+    "linear": 1.0
+   },
+   "mae": 19.536132543875432,
+   "gain": 5.19495580178075,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 1.0,
+    "noise": 0.5,
+    "linear": 0.0
+   },
+   "mae": 19.39607821610938,
+   "gain": 5.874612161819883,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 1.0,
+    "noise": 0.5,
+    "linear": 1.0
+   },
+   "mae": 19.453354433164137,
+   "gain": 5.5966618419606275,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 2.0,
+    "noise": 0.05,
+    "linear": 0.0
+   },
+   "mae": 19.411561998894715,
+   "gain": 5.79947238131202,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 2.0,
+    "noise": 0.05,
+    "linear": 1.0
+   },
+   "mae": 19.48768678064302,
+   "gain": 5.430053650044741,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 2.0,
+    "noise": 0.2,
+    "linear": 0.0
+   },
+   "mae": 19.44113156861451,
+   "gain": 5.655977021730925,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 2.0,
+    "noise": 0.2,
+    "linear": 1.0
+   },
+   "mae": 19.513599726723797,
+   "gain": 5.304303172411733,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 2.0,
+    "noise": 0.5,
+    "linear": 0.0
+   },
+   "mae": 19.507857154985146,
+   "gain": 5.332170753995321,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "length": 2.0,
+    "noise": 0.5,
+    "linear": 1.0
+   },
+   "mae": 19.58607276646333,
+   "gain": 4.9526056334922455,
+   "fallback_rate": 0.0
+  }
+ ],
+ "seconds": 54.1
+}

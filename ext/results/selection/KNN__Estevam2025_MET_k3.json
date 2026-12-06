@@ -1,0 +1,119 @@
+{
+ "panel": "Estevam2025_MET",
+ "k": 3,
+ "method": "KNN",
+ "episodes_total": 77136,
+ "episodes_sampled": 3000,
+ "sample_ids_sha256": "453bab9147aff6d99d83df243cc6c2e0824b32e0a3a97bc20e40603d2af1f69d",
+ "mae_xgboost": 0.2727857122694238,
+ "references": {
+  "SER": {
+   "mae": 0.24207755151019733,
+   "mae_xgboost_same_episodes": 0.2727857122694238,
+   "n": 3000
+  },
+  "RidgeSupports": {
+   "mae": 0.2863717419251094,
+   "mae_xgboost_same_episodes": 0.2727857122694238,
+   "n": 3000
+  },
+  "QueryMedian": {
+   "mae": 1.181535638578479,
+   "mae_xgboost_same_episodes": 0.2727857122694238,
+   "n": 3000
+  }
+ },
+ "settings": [
+  {
+   "setting": {
+    "K": 5,
+    "agg": "mean"
+   },
+   "mae": 0.26355890574545576,
+   "gain": 3.3824376090691,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 5,
+    "agg": "median"
+   },
+   "mae": 0.2591798488315095,
+   "gain": 4.9877478276707095,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 10,
+    "agg": "mean"
+   },
+   "mae": 0.255006611896664,
+   "gain": 6.517606888149544,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 10,
+    "agg": "median"
+   },
+   "mae": 0.2528359918883921,
+   "gain": 7.313330384887536,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 20,
+    "agg": "mean"
+   },
+   "mae": 0.2551852278226683,
+   "gain": 6.452128412565804,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 20,
+    "agg": "median"
+   },
+   "mae": 0.2532103360334852,
+   "gain": 7.176100270458615,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 40,
+    "agg": "mean"
+   },
+   "mae": 0.2579431433160188,
+   "gain": 5.441109371133531,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 40,
+    "agg": "median"
+   },
+   "mae": 0.2568721333104254,
+   "gain": 5.833728909995444,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 80,
+    "agg": "mean"
+   },
+   "mae": 0.26653523447393845,
+   "gain": 2.29135087152654,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "K": 80,
+    "agg": "median"
+   },
+   "mae": 0.2660966665206753,
+   "gain": 2.45212467071657,
+   "fallback_rate": 0.0
+  }
+ ],
+ "seconds": 3.5
+}

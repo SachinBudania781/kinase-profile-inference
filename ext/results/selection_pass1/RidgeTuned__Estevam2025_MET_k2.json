@@ -1,0 +1,85 @@
+{
+ "panel": "Estevam2025_MET",
+ "k": 2,
+ "method": "RidgeTuned",
+ "episodes_total": 77136,
+ "episodes_sampled": 3000,
+ "sample_ids_sha256": "e57fb0cb36644395a3945fcdadbbf71d1fd34b2e09f9c31fb65b1b723b40686c",
+ "mae_xgboost": 0.2785796718600975,
+ "references": {
+  "SER": {
+   "mae": 0.25496742093155317,
+   "mae_xgboost_same_episodes": 0.2785796718600975,
+   "n": 3000
+  },
+  "RidgeSupports": {
+   "mae": 0.29653716321668744,
+   "mae_xgboost_same_episodes": 0.2785796718600975,
+   "n": 3000
+  },
+  "QueryMedian": {
+   "mae": 1.1775327713026047,
+   "mae_xgboost_same_episodes": 0.2785796718600975,
+   "n": 3000
+  }
+ },
+ "settings": [
+  {
+   "setting": {
+    "lam": 0.003
+   },
+   "mae": 0.29683647533402624,
+   "gain": -6.553530396538506,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "lam": 0.01
+   },
+   "mae": 0.29773624803380433,
+   "gain": -6.876516167097513,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "lam": 0.03
+   },
+   "mae": 0.30098942479041335,
+   "gain": -8.04428865203416,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "lam": 0.1
+   },
+   "mae": 0.315389784566382,
+   "gain": -13.213495608096807,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "lam": 0.3
+   },
+   "mae": 0.3663982917004709,
+   "gain": -31.523699936180485,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "lam": 1.0
+   },
+   "mae": 0.5345942387104646,
+   "gain": -91.89994558502367,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "lam": 3.0
+   },
+   "mae": 0.7848417161644435,
+   "gain": -181.72971521001372,
+   "fallback_rate": 0.0
+  }
+ ],
+ "seconds": 2.6
+}

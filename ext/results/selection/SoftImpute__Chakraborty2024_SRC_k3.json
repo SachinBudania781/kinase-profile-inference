@@ -1,0 +1,164 @@
+{
+ "panel": "Chakraborty2024_SRC",
+ "k": 3,
+ "method": "SoftImpute",
+ "episodes_total": 13500,
+ "episodes_sampled": 3000,
+ "sample_ids_sha256": "639aa54a5d95d2a662bf203d7873da9eb8a4ae0e60ff4e571e5728ee1d18b31b",
+ "mae_xgboost": 0.17109254616358513,
+ "references": {
+  "SER": {
+   "mae": 0.16900673875030317,
+   "mae_xgboost_same_episodes": 0.17109254616358513,
+   "n": 3000
+  },
+  "RidgeSupports": {
+   "mae": 0.17419044596071778,
+   "mae_xgboost_same_episodes": 0.17109254616358513,
+   "n": 3000
+  },
+  "QueryMedian": {
+   "mae": 0.26178543151882794,
+   "mae_xgboost_same_episodes": 0.17109254616358513,
+   "n": 3000
+  }
+ },
+ "settings": [
+  {
+   "setting": {
+    "shrink": 0.005,
+    "rank": 1
+   },
+   "mae": 0.1914013521391158,
+   "gain": -11.870070573450347,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.005,
+    "rank": 2
+   },
+   "mae": 0.21563987735834844,
+   "gain": -26.036979514099162,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.005,
+    "rank": 4
+   },
+   "mae": 0.19168354918058214,
+   "gain": -12.03500881757264,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.01,
+    "rank": 1
+   },
+   "mae": 0.1910583264680814,
+   "gain": -11.66957927284955,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.01,
+    "rank": 2
+   },
+   "mae": 0.2099605243518197,
+   "gain": -22.71751695779434,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.01,
+    "rank": 4
+   },
+   "mae": 0.19168354918058222,
+   "gain": -12.03500881757269,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.02,
+    "rank": 1
+   },
+   "mae": 0.1904519845640245,
+   "gain": -11.315185164132997,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.02,
+    "rank": 2
+   },
+   "mae": 0.20095363239923725,
+   "gain": -17.453177771462535,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.02,
+    "rank": 4
+   },
+   "mae": 0.1916835491805822,
+   "gain": -12.035008817572674,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.05,
+    "rank": 1
+   },
+   "mae": 0.1891914045542409,
+   "gain": -10.578402622725065,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.05,
+    "rank": 2
+   },
+   "mae": 0.18561056092306347,
+   "gain": -8.485474724069721,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.05,
+    "rank": 4
+   },
+   "mae": 0.19168354918058222,
+   "gain": -12.03500881757269,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.1,
+    "rank": 1
+   },
+   "mae": 0.1890101910838873,
+   "gain": -10.472487155092512,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.1,
+    "rank": 2
+   },
+   "mae": 0.17868684574625285,
+   "gain": -4.438708612943694,
+   "fallback_rate": 0.0
+  },
+  {
+   "setting": {
+    "shrink": 0.1,
+    "rank": 4
+   },
+   "mae": 0.19168354918058222,
+   "gain": -12.03500881757269,
+   "fallback_rate": 0.0
+  }
+ ],
+ "seconds": 0.4
+}

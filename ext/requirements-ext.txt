@@ -1,0 +1,4 @@
+# Extension comparators (folder ext/). Same environment as the frozen code (requirements.txt, requirements-lock.txt).
+# RidgeTuned, SoftImpute, KNN and GP need only numpy (already required by the frozen code).
+# TabPFN is optional: install `tabpfn` and `torch` on the machine that holds the model weights.
+# The installed tabpfn and torch versions are written into ext_run_manifest.json when TabPFN runs.

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "seed": 20261112,
+  "ext_bundle_sha256": "60202902c3a9e19f01d2f66d41965ba88c2437a77d8dec65c54f63b3c882d02d",
+  "files": {
+    "ext/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ext/comparators.py": "d0ee7e38638bd47e084f1a55ca353341954bf25e505ed56f0d9124131456c947",
+    "ext/paired_vs_ser.py": "09cc6cdc8cd9c869df678e57fa9efa0aa0edfe269f72196ba1ba84a62b0f8c3a",
+    "ext/requirements-ext.txt": "09832805147192d8d06677b75066c56a1fe5458c8c9df1a45bba537a957e1ad8",
+    "ext/run_ext.py": "e0fcb6608b6e5f4e1b68c28a794134807e4608f6846167fb613fed3f03efe29b",
+    "ext/select_settings.py": "b227d14f080480ea71bc3cd05707c50b47b5a0bd5c31590f9ca13a729d2ba3ab",
+    "ext/settings_fixed.json": "74e8ef7564afe3acaf2988cf290b825d5741de630684766b1afcd2fba61bc86f",
+    "ext/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ext/tests/test_comparators.py": "e748caaf079548c2b8954a3dd37d43bb1b61f560c5d95e2879668745f71ab97b",
+    "ext/tests/test_paired.py": "813dfd535eebc8dc55d7c4a63fe008af83573f6ec5a71f5c562fca5d5fa4070a",
+    "ext/tests/test_run_ext.py": "c37fdebbc440503d86565e8817dd2c4b94d57708fefbf2c65da48fc552acb7ef"
+  }
+}

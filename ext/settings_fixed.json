@@ -1,0 +1,802 @@
+{
+ "selected_on": "development panels only (roles core_dev and stress_test)",
+ "episodes_sampled_per_panel_budget": 3000,
+ "seed": 20261112,
+ "score": "equal-study mean over budgets of 100*(MAE_XGBoost-MAE_setting)/MAE_XGBoost on the sampled episodes",
+ "settings": {
+  "RidgeTuned": {
+   "lam": 0.01
+  },
+  "SoftImpute": {
+   "shrink": 0.02,
+   "rank": 1
+  },
+  "KNN": {
+   "K": 20,
+   "agg": "median"
+  },
+  "GP": {
+   "length": 1.0,
+   "noise": 2.0,
+   "linear": 1.0
+  },
+  "TabPFN": {
+   "context_cap": 2000,
+   "tuned": false
+  }
+ },
+ "development_summary": {
+  "RidgeTuned": {
+   "studies": [
+    "Chakraborty2024_SRC",
+    "DuongLy2016_multi_kinase",
+    "Estevam2025_MET",
+    "Jung2025_ABL1",
+    "KiRHub2026_multi_kinase",
+    "Lee2026_EGFR",
+    "Nakamura2021_FGFR1_FGFR2_FGFR3",
+    "OKL2026_multi_kinase",
+    "Oh2026_ALK",
+    "Robichaux2021_EGFR"
+   ],
+   "n_study_budget_runs": 18,
+   "score_by_setting": [
+    {
+     "setting": {
+      "lam": 0.003
+     },
+     "score": 1.4094201376679447
+    },
+    {
+     "setting": {
+      "lam": 0.01
+     },
+     "score": 1.4359797695507015
+    },
+    {
+     "setting": {
+      "lam": 0.03
+     },
+     "score": 1.4256753532564326
+    },
+    {
+     "setting": {
+      "lam": 0.1
+     },
+     "score": 0.977601571390605
+    },
+    {
+     "setting": {
+      "lam": 0.3
+     },
+     "score": -1.4687469919262177
+    },
+    {
+     "setting": {
+      "lam": 1.0
+     },
+     "score": -11.194096288671718
+    },
+    {
+     "setting": {
+      "lam": 3.0
+     },
+     "score": -28.35548934661977
+    }
+   ],
+   "chosen_index": 1,
+   "chosen_per_study_gain": {
+    "Chakraborty2024_SRC": -1.506411475951825,
+    "DuongLy2016_multi_kinase": 8.32001598015259,
+    "Estevam2025_MET": -6.245977021937358,
+    "Jung2025_ABL1": -1.807449071390379,
+    "KiRHub2026_multi_kinase": 3.387552115044935,
+    "Lee2026_EGFR": -0.6117250480518636,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 2.4299657136946324,
+    "OKL2026_multi_kinase": 6.512923896859845,
+    "Oh2026_ALK": 0.21822332323874488,
+    "Robichaux2021_EGFR": 3.662679283847697
+   },
+   "chosen_fallback_rate": 0.0
+  },
+  "SoftImpute": {
+   "studies": [
+    "Chakraborty2024_SRC",
+    "DuongLy2016_multi_kinase",
+    "Estevam2025_MET",
+    "Jung2025_ABL1",
+    "KiRHub2026_multi_kinase",
+    "Lee2026_EGFR",
+    "Nakamura2021_FGFR1_FGFR2_FGFR3",
+    "OKL2026_multi_kinase",
+    "Oh2026_ALK",
+    "Robichaux2021_EGFR"
+   ],
+   "n_study_budget_runs": 18,
+   "score_by_setting": [
+    {
+     "setting": {
+      "shrink": 0.005,
+      "rank": 1
+     },
+     "score": -4.164712082637536
+    },
+    {
+     "setting": {
+      "shrink": 0.005,
+      "rank": 2
+     },
+     "score": -19.324764387356385
+    },
+    {
+     "setting": {
+      "shrink": 0.005,
+      "rank": 4
+     },
+     "score": -7.70981535452186
+    },
+    {
+     "setting": {
+      "shrink": 0.01,
+      "rank": 1
+     },
+     "score": -3.6522248632889984
+    },
+    {
+     "setting": {
+      "shrink": 0.01,
+      "rank": 2
+     },
+     "score": -13.031600810885674
+    },
+    {
+     "setting": {
+      "shrink": 0.01,
+      "rank": 4
+     },
+     "score": -6.282761159958572
+    },
+    {
+     "setting": {
+      "shrink": 0.02,
+      "rank": 1
+     },
+     "score": -3.527047327687364
+    },
+    {
+     "setting": {
+      "shrink": 0.02,
+      "rank": 2
+     },
+     "score": -7.698315449788484
+    },
+    {
+     "setting": {
+      "shrink": 0.02,
+      "rank": 4
+     },
+     "score": -5.644785553060269
+    },
+    {
+     "setting": {
+      "shrink": 0.05,
+      "rank": 1
+     },
+     "score": -5.127746009814568
+    },
+    {
+     "setting": {
+      "shrink": 0.05,
+      "rank": 2
+     },
+     "score": -5.11657417005794
+    },
+    {
+     "setting": {
+      "shrink": 0.05,
+      "rank": 4
+     },
+     "score": -7.100837334477971
+    },
+    {
+     "setting": {
+      "shrink": 0.1,
+      "rank": 1
+     },
+     "score": -9.412225132299657
+    },
+    {
+     "setting": {
+      "shrink": 0.1,
+      "rank": 2
+     },
+     "score": -8.313495304231404
+    },
+    {
+     "setting": {
+      "shrink": 0.1,
+      "rank": 4
+     },
+     "score": -10.885061162940309
+    }
+   ],
+   "chosen_index": 6,
+   "chosen_per_study_gain": {
+    "Chakraborty2024_SRC": -10.324990814561776,
+    "DuongLy2016_multi_kinase": 8.37119254187959,
+    "Estevam2025_MET": -18.50861524973545,
+    "Jung2025_ABL1": -14.622619658445558,
+    "KiRHub2026_multi_kinase": 0.011732444166685951,
+    "Lee2026_EGFR": -7.190269057715245,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 3.1550954281609496,
+    "OKL2026_multi_kinase": 4.296282830113109,
+    "Oh2026_ALK": -4.530702277751918,
+    "Robichaux2021_EGFR": 4.072420537015979
+   },
+   "chosen_fallback_rate": 0.0
+  },
+  "KNN": {
+   "studies": [
+    "Chakraborty2024_SRC",
+    "DuongLy2016_multi_kinase",
+    "Estevam2025_MET",
+    "Jung2025_ABL1",
+    "KiRHub2026_multi_kinase",
+    "Lee2026_EGFR",
+    "Nakamura2021_FGFR1_FGFR2_FGFR3",
+    "OKL2026_multi_kinase",
+    "Oh2026_ALK",
+    "Robichaux2021_EGFR"
+   ],
+   "n_study_budget_runs": 18,
+   "score_by_setting": [
+    {
+     "setting": {
+      "K": 5,
+      "agg": "mean"
+     },
+     "score": -2.687861077534428
+    },
+    {
+     "setting": {
+      "K": 5,
+      "agg": "median"
+     },
+     "score": -2.652286517011359
+    },
+    {
+     "setting": {
+      "K": 10,
+      "agg": "mean"
+     },
+     "score": -0.8217879082117424
+    },
+    {
+     "setting": {
+      "K": 10,
+      "agg": "median"
+     },
+     "score": -0.3336471035647001
+    },
+    {
+     "setting": {
+      "K": 20,
+      "agg": "mean"
+     },
+     "score": -0.7849377143455024
+    },
+    {
+     "setting": {
+      "K": 20,
+      "agg": "median"
+     },
+     "score": -0.18257336478752215
+    },
+    {
+     "setting": {
+      "K": 40,
+      "agg": "mean"
+     },
+     "score": -1.7342626970414692
+    },
+    {
+     "setting": {
+      "K": 40,
+      "agg": "median"
+     },
+     "score": -0.7471201143803696
+    },
+    {
+     "setting": {
+      "K": 80,
+      "agg": "mean"
+     },
+     "score": -3.5200121616962994
+    },
+    {
+     "setting": {
+      "K": 80,
+      "agg": "median"
+     },
+     "score": -2.611427304929856
+    }
+   ],
+   "chosen_index": 5,
+   "chosen_per_study_gain": {
+    "Chakraborty2024_SRC": -1.0342922116654698,
+    "DuongLy2016_multi_kinase": 11.223038934971887,
+    "Estevam2025_MET": 7.135294940740591,
+    "Jung2025_ABL1": -2.596579893520141,
+    "KiRHub2026_multi_kinase": 4.937430552584498,
+    "Lee2026_EGFR": -2.45716253491602,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 5.169899527736934,
+    "OKL2026_multi_kinase": 5.027948113679519,
+    "Oh2026_ALK": -2.6010514492960075,
+    "Robichaux2021_EGFR": -26.630259628191016
+   },
+   "chosen_fallback_rate": 0.0
+  },
+  "GP": {
+   "studies": [
+    "Chakraborty2024_SRC",
+    "DuongLy2016_multi_kinase",
+    "Estevam2025_MET",
+    "Jung2025_ABL1",
+    "KiRHub2026_multi_kinase",
+    "Lee2026_EGFR",
+    "Nakamura2021_FGFR1_FGFR2_FGFR3",
+    "OKL2026_multi_kinase",
+    "Oh2026_ALK",
+    "Robichaux2021_EGFR"
+   ],
+   "n_study_budget_runs": 18,
+   "score_by_setting": [
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 0.2,
+      "linear": 0.0
+     },
+     "score": -0.7684686089986105
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 0.2,
+      "linear": 1.0
+     },
+     "score": 0.7102612091613991
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 0.2,
+      "linear": 4.0
+     },
+     "score": 0.4307814735000237
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 0.5,
+      "linear": 0.0
+     },
+     "score": -0.22792520603869265
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 0.5,
+      "linear": 1.0
+     },
+     "score": 1.8660605217006538
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 0.5,
+      "linear": 4.0
+     },
+     "score": 1.541968991365608
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 1.0,
+      "linear": 0.0
+     },
+     "score": -0.451146651153011
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 1.0,
+      "linear": 1.0
+     },
+     "score": 2.4300279933198015
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 1.0,
+      "linear": 4.0
+     },
+     "score": 2.094480373067301
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 2.0,
+      "linear": 0.0
+     },
+     "score": -1.3918081425584208
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 2.0,
+      "linear": 1.0
+     },
+     "score": 2.7101320369469764
+    },
+    {
+     "setting": {
+      "length": 1.0,
+      "noise": 2.0,
+      "linear": 4.0
+     },
+     "score": 2.4647593128805836
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 0.2,
+      "linear": 0.0
+     },
+     "score": 1.2490716067653584
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 0.2,
+      "linear": 1.0
+     },
+     "score": 1.5567986798686415
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 0.2,
+      "linear": 4.0
+     },
+     "score": 1.3672851704971634
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 0.5,
+      "linear": 0.0
+     },
+     "score": 1.0633289193144186
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 0.5,
+      "linear": 1.0
+     },
+     "score": 2.094511092321624
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 0.5,
+      "linear": 4.0
+     },
+     "score": 1.8307997399997853
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 1.0,
+      "linear": 0.0
+     },
+     "score": 0.29825006831990936
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 1.0,
+      "linear": 1.0
+     },
+     "score": 2.313564257224826
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 1.0,
+      "linear": 4.0
+     },
+     "score": 2.0328349001790436
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 2.0,
+      "linear": 0.0
+     },
+     "score": -1.133601205537189
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 2.0,
+      "linear": 1.0
+     },
+     "score": 2.38383340146047
+    },
+    {
+     "setting": {
+      "length": 2.0,
+      "noise": 2.0,
+      "linear": 4.0
+     },
+     "score": 2.1550770039098563
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 0.2,
+      "linear": 0.0
+     },
+     "score": 1.6375663102372162
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 0.2,
+      "linear": 1.0
+     },
+     "score": 1.6966609701874045
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 0.2,
+      "linear": 4.0
+     },
+     "score": 1.5510395670928467
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 0.5,
+      "linear": 0.0
+     },
+     "score": 0.6954340073598922
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 0.5,
+      "linear": 1.0
+     },
+     "score": 1.8757970989271862
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 0.5,
+      "linear": 4.0
+     },
+     "score": 1.6427446429256203
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 1.0,
+      "linear": 0.0
+     },
+     "score": -0.9358789719902321
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 1.0,
+      "linear": 1.0
+     },
+     "score": 1.9349766139902944
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 1.0,
+      "linear": 4.0
+     },
+     "score": 1.6602809727240533
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 2.0,
+      "linear": 0.0
+     },
+     "score": -3.8956953451571863
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 2.0,
+      "linear": 1.0
+     },
+     "score": 1.895222037998631
+    },
+    {
+     "setting": {
+      "length": 4.0,
+      "noise": 2.0,
+      "linear": 4.0
+     },
+     "score": 1.674459330528317
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 0.2,
+      "linear": 0.0
+     },
+     "score": 0.07738311979569508
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 0.2,
+      "linear": 1.0
+     },
+     "score": 1.4001833493864648
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 0.2,
+      "linear": 4.0
+     },
+     "score": 1.2578341579964358
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 0.5,
+      "linear": 0.0
+     },
+     "score": -3.2184616392444783
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 0.5,
+      "linear": 1.0
+     },
+     "score": 1.4468723277472648
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 0.5,
+      "linear": 4.0
+     },
+     "score": 1.2107218789463885
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 1.0,
+      "linear": 0.0
+     },
+     "score": -7.9338469375925085
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 1.0,
+      "linear": 1.0
+     },
+     "score": 1.4954416896021292
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 1.0,
+      "linear": 4.0
+     },
+     "score": 1.2166319589960264
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 2.0,
+      "linear": 0.0
+     },
+     "score": -15.575859998977615
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 2.0,
+      "linear": 1.0
+     },
+     "score": 1.5075296009373995
+    },
+    {
+     "setting": {
+      "length": 8.0,
+      "noise": 2.0,
+      "linear": 4.0
+     },
+     "score": 1.2866696535305429
+    }
+   ],
+   "chosen_index": 10,
+   "chosen_per_study_gain": {
+    "Chakraborty2024_SRC": -2.015464809187294,
+    "DuongLy2016_multi_kinase": 8.90185972436166,
+    "Estevam2025_MET": -3.7112378872078704,
+    "Jung2025_ABL1": -0.7872537888194737,
+    "KiRHub2026_multi_kinase": 4.644854075161155,
+    "Lee2026_EGFR": 0.9699267493972654,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 4.768316588058402,
+    "OKL2026_multi_kinase": 8.322342070789293,
+    "Oh2026_ALK": -0.3227504547941166,
+    "Robichaux2021_EGFR": 6.330728101710744
+   },
+   "chosen_fallback_rate": 0.0
+  }
+ },
+ "frozen_methods_on_same_episodes": {
+  "SER": {
+   "per_study": {
+    "Chakraborty2024_SRC": 1.2804144395476476,
+    "DuongLy2016_multi_kinase": 7.129636365687311,
+    "Estevam2025_MET": 9.866594294026466,
+    "Jung2025_ABL1": 1.332850555249681,
+    "KiRHub2026_multi_kinase": 8.182194187600238,
+    "Lee2026_EGFR": 0.7114839810098335,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 0.0,
+    "OKL2026_multi_kinase": 4.659041569663772,
+    "Oh2026_ALK": 0.47426476021833563,
+    "Robichaux2021_EGFR": 6.813535144169589
+   },
+   "mean_over_studies": 4.045001529717288
+  },
+  "RidgeSupports": {
+   "per_study": {
+    "Chakraborty2024_SRC": -1.4608221473185634,
+    "DuongLy2016_multi_kinase": 8.875367608685979,
+    "Estevam2025_MET": -5.713282599635779,
+    "Jung2025_ABL1": -1.8073996040652807,
+    "KiRHub2026_multi_kinase": 3.3204683130390142,
+    "Lee2026_EGFR": -0.6223734351862015,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 2.273998813748785,
+    "OKL2026_multi_kinase": 7.673308330428347,
+    "Oh2026_ALK": 0.27762874376015234,
+    "Robichaux2021_EGFR": 5.189108012670578
+   },
+   "mean_over_studies": 1.8006002036127033
+  },
+  "QueryMedian": {
+   "per_study": {
+    "Chakraborty2024_SRC": -47.94734935690549,
+    "DuongLy2016_multi_kinase": 3.793202512961706,
+    "Estevam2025_MET": -327.9142430263803,
+    "Jung2025_ABL1": -97.81997613990711,
+    "KiRHub2026_multi_kinase": 1.6658425975464883,
+    "Lee2026_EGFR": -52.70799645858027,
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": 3.5239392697975496,
+    "OKL2026_multi_kinase": 4.353088545059899,
+    "Oh2026_ALK": -36.55759817430164,
+    "Robichaux2021_EGFR": -33.26818444611031
+   },
+   "mean_over_studies": -58.28792746768196
+  }
+ }
+}
