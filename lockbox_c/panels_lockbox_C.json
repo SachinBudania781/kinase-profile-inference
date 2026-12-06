@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "note": "Lockbox C registry (protocol/AMENDMENT_2026-12-06_LOCKBOX_C.md). A separate file, kept outside configs/ because integrity.py hashes configs/*.json into the freeze record; the frozen configs/panels.json is untouched. The frozen data_pipeline.py knows only the roles lockbox_A and lockbox_B, so the four Lockbox C panels use the role name lockbox_B inside this file only; the file name and the study names identify them as Lockbox C. Panel root key lockbox_b points at the Lockbox C folder (kept outside the repository until scoring), exactly as for Lockbox B. Declared counts are those of protocol/LOCKBOX_C_INCLUSION_2026-12-06.md, checked by the frozen loader.",
+  "seed": 20261112,
+  "roots": {
+    "archive": "Not used by the four Lockbox C panels (needed only because the frozen command line asks for it).",
+    "lockbox_b": "Folder holding the four Lockbox C panels (kept outside the repository)."
+  },
+  "panels": {
+    "Mologni2015_ALK": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 8,
+        "sites": 6,
+        "drugs": 6,
+        "budgets": [
+          2,
+          3
+        ]
+      }
+    },
+    "Nakazawa2025_FLT3": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 31,
+        "sites": 18,
+        "drugs": 3,
+        "budgets": [
+          2
+        ]
+      }
+    },
+    "Tangpeerachaikul2025_ROS1": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 28,
+        "sites": 19,
+        "drugs": 6,
+        "budgets": [
+          2,
+          3
+        ]
+      }
+    },
+    "Lin2024_ALK": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 21,
+        "sites": 11,
+        "drugs": 7,
+        "budgets": [
+          2,
+          3
+        ]
+      }
+    }
+  }
+}
