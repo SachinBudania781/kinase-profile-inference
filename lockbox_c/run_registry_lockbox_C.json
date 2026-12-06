@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "note": "Lockbox C run registry (protocol/ADDENDUM_2026-12-xx_PART2). Development panels copied unchanged from configs/panels.json so that the frozen runner fits its development pool as it did for Lockbox A and B; the four Lockbox C panels copied unchanged from lockbox_c/panels_lockbox_C.json under the role name lockbox_B (the frozen role list has no other lockbox role). No Lockbox A or Lockbox B panel is listed.",
+  "seed": 20261112,
+  "roots": {
+    "archive": "Folder holding the 59 cleaned archive folders (SER_Code_and_All_Cleaned_Study_Data/SER/data).",
+    "lockbox_b": "Folder holding the Lockbox B panels (kept outside the repository)."
+  },
+  "panels": {
+    "Estevam2025_MET": {
+      "role": "core_dev",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": false,
+      "prior": "companion_context",
+      "scale_kind": "fitness_score",
+      "max_masks_per_profile": {
+        "2": 24,
+        "3": 24
+      },
+      "min_groups": 4
+    },
+    "DuongLy2016_multi_kinase": {
+      "role": "core_dev",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": true,
+      "prior": "drug_median",
+      "scale_kind": "remaining_activity",
+      "max_masks_per_profile": {
+        "2": 120,
+        "3": 120
+      },
+      "min_groups": 4
+    },
+    "Robichaux2021_EGFR": {
+      "role": "core_dev",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "scale_kind": "ic50_log10_ratio",
+      "max_masks_per_profile": {
+        "2": 120,
+        "3": 120
+      },
+      "min_groups": 4
+    },
+    "Nakamura2021_FGFR1_FGFR2_FGFR3": {
+      "role": "core_dev",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": true,
+      "prior": "drug_median",
+      "scale_kind": "ic50_log10_ratio",
+      "max_masks_per_profile": {
+        "2": null,
+        "3": null
+      },
+      "min_groups": 3
+    },
+    "KiRHub2026_multi_kinase": {
+      "role": "core_dev",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": true,
+      "prior": "drug_median",
+      "scale_kind": "remaining_activity",
+      "max_masks_per_profile": {
+        "2": 60,
+        "3": 60
+      },
+      "min_groups": 4
+    },
+    "OKL2026_multi_kinase": {
+      "role": "core_dev",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": true,
+      "prior": "drug_median",
+      "scale_kind": "remaining_binding",
+      "max_masks_per_profile": {
+        "2": 120,
+        "3": 120
+      },
+      "min_groups": 4
+    },
+    "Jung2025_ABL1": {
+      "role": "stress_test",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "scale_kind": "other",
+      "max_masks_per_profile": {
+        "2": null,
+        "3": null
+      },
+      "min_groups": 4
+    },
+    "Chakraborty2024_SRC": {
+      "role": "stress_test",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "scale_kind": "other",
+      "max_masks_per_profile": {
+        "2": null,
+        "3": null
+      },
+      "min_groups": 4
+    },
+    "Lee2026_EGFR": {
+      "role": "stress_test",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "scale_kind": "other",
+      "max_masks_per_profile": {
+        "2": null,
+        "3": null
+      },
+      "min_groups": 4
+    },
+    "Oh2026_ALK": {
+      "role": "stress_test",
+      "root": "archive",
+      "format": "matrix_npz",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "scale_kind": "other",
+      "max_masks_per_profile": {
+        "2": null,
+        "3": null
+      },
+      "min_groups": 4
+    },
+    "Mologni2015_ALK": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 8,
+        "sites": 6,
+        "drugs": 6,
+        "budgets": [
+          2,
+          3
+        ]
+      }
+    },
+    "Nakazawa2025_FLT3": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 31,
+        "sites": 18,
+        "drugs": 3,
+        "budgets": [
+          2
+        ]
+      }
+    },
+    "Tangpeerachaikul2025_ROS1": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 28,
+        "sites": 19,
+        "drugs": 6,
+        "budgets": [
+          2,
+          3
+        ]
+      }
+    },
+    "Lin2024_ALK": {
+      "role": "lockbox_B",
+      "root": "lockbox_b",
+      "format": "ser_csv",
+      "multi_gene": false,
+      "prior": "drug_median",
+      "declared": {
+        "variants": 21,
+        "sites": 11,
+        "drugs": 7,
+        "budgets": [
+          2,
+          3
+        ]
+      }
+    }
+  }
+}
