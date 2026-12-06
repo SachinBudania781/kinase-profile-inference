@@ -1,0 +1,272 @@
+{
+  "n_studies": 20,
+  "rule": "RidgeSupports if sites <= 11, else SER",
+  "threshold": 11,
+  "mean_gain": {
+    "always_SER": 5.866935990031666,
+    "always_ridge": 4.34638474114249,
+    "rule": 6.914076867604446,
+    "per_study_best_oracle": 7.636821255405531,
+    "rule_leave_one_study_out": 5.957885781585385
+  },
+  "studies_where_ridge_beats_SER": 10,
+  "right_picks": 15,
+  "spearman_ridge_advantage": {
+    "sites": -0.4765909965007971,
+    "variants": -0.4580669748534033
+  },
+  "threshold_curve": {
+    "3": {
+      "mean_gain": 5.947731185011695,
+      "studies_on_ridge": 1
+    },
+    "8": {
+      "mean_gain": 6.733445137785184,
+      "studies_on_ridge": 5
+    },
+    "11": {
+      "mean_gain": 6.914076867604446,
+      "studies_on_ridge": 7
+    },
+    "12": {
+      "mean_gain": 6.117302408146628,
+      "studies_on_ridge": 9
+    },
+    "13": {
+      "mean_gain": 6.024270934002504,
+      "studies_on_ridge": 10
+    },
+    "15": {
+      "mean_gain": 5.841432173479474,
+      "studies_on_ridge": 11
+    },
+    "21": {
+      "mean_gain": 5.955304987139931,
+      "studies_on_ridge": 12
+    },
+    "48": {
+      "mean_gain": 5.701083040437723,
+      "studies_on_ridge": 13
+    },
+    "62": {
+      "mean_gain": 5.599475831446137,
+      "studies_on_ridge": 14
+    },
+    "131": {
+      "mean_gain": 5.602909784448554,
+      "studies_on_ridge": 15
+    },
+    "246": {
+      "mean_gain": 5.406640991125745,
+      "studies_on_ridge": 16
+    },
+    "286": {
+      "mean_gain": 5.337000622410971,
+      "studies_on_ridge": 17
+    },
+    "287": {
+      "mean_gain": 4.515409895512824,
+      "studies_on_ridge": 18
+    },
+    "322": {
+      "mean_gain": 4.336837712208903,
+      "studies_on_ridge": 19
+    }
+  },
+  "shuffle_check": {
+    "sites": {
+      "best_threshold_mean_gain": 6.914076867604446,
+      "share_of_shuffles_reaching_it": 0.0354,
+      "shuffle_median": 5.9837097363996525
+    },
+    "variants": {
+      "best_threshold_mean_gain": 6.8531131218604076,
+      "share_of_shuffles_reaching_it": 0.0594,
+      "shuffle_median": 6.063038225938026
+    }
+  },
+  "shuffle_seed": 20261206,
+  "n_shuffles": 5000,
+  "studies": [
+    {
+      "study": "Nakamura2021_FGFR1_FGFR2_FGFR3",
+      "role": "core_dev",
+      "variants": 72,
+      "sites": 3,
+      "inhibitors": 8,
+      "ser": 0.0,
+      "ridge": 1.6159038996005755
+    },
+    {
+      "study": "Bahcall2022_MET",
+      "role": "lockbox_A",
+      "variants": 8,
+      "sites": 8,
+      "inhibitors": 6,
+      "ser": 0.9000563762297289,
+      "ridge": 7.659839452478547
+    },
+    {
+      "study": "Gainor2016_ALK",
+      "role": "lockbox_A",
+      "variants": 10,
+      "sites": 8,
+      "inhibitors": 5,
+      "ser": 3.514823516970987,
+      "ridge": -5.214655795896556
+    },
+    {
+      "study": "Peng2024_ROS1",
+      "role": "lockbox_B",
+      "variants": 14,
+      "sites": 8,
+      "inhibitors": 4,
+      "ser": 19.03400920257165,
+      "ridge": 23.754224934334133
+    },
+    {
+      "study": "Villa2024_ALK",
+      "role": "lockbox_B",
+      "variants": 9,
+      "sites": 8,
+      "inhibitors": 7,
+      "ser": 2.99817199732192,
+      "ridge": 15.961931557647958
+    },
+    {
+      "study": "OKL2026_multi_kinase",
+      "role": "core_dev",
+      "variants": 59,
+      "sites": 11,
+      "inhibitors": 158,
+      "ser": 4.7522542144346325,
+      "ridge": 7.772051063857011
+    },
+    {
+      "study": "Takei2025_ALK",
+      "role": "lockbox_B",
+      "variants": 12,
+      "sites": 11,
+      "inhibitors": 4,
+      "ser": 28.316201595308684,
+      "ridge": 28.90903934227154
+    },
+    {
+      "study": "Fujino2019_MET",
+      "role": "lockbox_A",
+      "variants": 26,
+      "sites": 12,
+      "inhibitors": 7,
+      "ser": -2.1661664785234076,
+      "ridge": 1.0221660527014658
+    },
+    {
+      "study": "Zhang2016_ALK",
+      "role": "lockbox_A",
+      "variants": 16,
+      "sites": 12,
+      "inhibitors": 4,
+      "ser": 9.56644196713041,
+      "ridge": -9.55737975325083
+    },
+    {
+      "study": "Robichaux2021_EGFR",
+      "role": "core_dev",
+      "variants": 77,
+      "sites": 13,
+      "inhibitors": 18,
+      "ser": 6.689241862650125,
+      "ridge": 4.828612379767634
+    },
+    {
+      "study": "Wylie2017_ABL1",
+      "role": "lockbox_A",
+      "variants": 16,
+      "sites": 15,
+      "inhibitors": 6,
+      "ser": 7.425734660843643,
+      "ridge": 3.7689594503830386
+    },
+    {
+      "study": "DuongLy2016_multi_kinase",
+      "role": "core_dev",
+      "variants": 76,
+      "sites": 21,
+      "inhibitors": 183,
+      "ser": 8.39331081120491,
+      "ridge": 10.670767084414067
+    },
+    {
+      "study": "KiRHub2026_multi_kinase",
+      "role": "core_dev",
+      "variants": 314,
+      "sites": 48,
+      "inhibitors": 89,
+      "ser": 8.651125331251311,
+      "ridge": 3.5666863972071385
+    },
+    {
+      "study": "Abadie2026_EGFR",
+      "role": "lockbox_A",
+      "variants": 370,
+      "sites": 62,
+      "inhibitors": 3,
+      "ser": 0.9837460436357474,
+      "ridge": -1.0483981361959802
+    },
+    {
+      "study": "An2023_EGFR",
+      "role": "lockbox_A",
+      "variants": 199,
+      "sites": 131,
+      "inhibitors": 5,
+      "ser": 4.388839563720489,
+      "ridge": 4.4575186237688325
+    },
+    {
+      "study": "Chakraborty2024_SRC",
+      "role": "stress_test",
+      "variants": 3375,
+      "sites": 246,
+      "inhibitors": 4,
+      "ser": 1.0818123607074717,
+      "ridge": -2.843563505748693
+    },
+    {
+      "study": "Lee2026_EGFR",
+      "role": "stress_test",
+      "variants": 1588,
+      "sites": 286,
+      "inhibitors": 3,
+      "ser": 0.654319326934257,
+      "ridge": -0.7384880473612149
+    },
+    {
+      "study": "Estevam2025_MET",
+      "role": "core_dev",
+      "variants": 3214,
+      "sites": 287,
+      "inhibitors": 10,
+      "ser": 9.583517834021627,
+      "ridge": -6.848296703941335
+    },
+    {
+      "study": "Jung2025_ABL1",
+      "role": "stress_test",
+      "variants": 1836,
+      "sites": 322,
+      "inhibitors": 5,
+      "ser": 1.6810900456860707,
+      "ridge": -1.8903536203923565
+    },
+    {
+      "study": "Oh2026_ALK",
+      "role": "stress_test",
+      "variants": 1932,
+      "sites": 331,
+      "inhibitors": 3,
+      "ser": 0.8901895685330727,
+      "ridge": 1.081130147204833
+    }
+  ]
+}
