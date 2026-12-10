@@ -2,7 +2,7 @@
 
 **Can two or three measured inhibitor responses predict the response to another inhibitor for the same kinase variant, in the same assay?**
 
-This repository holds the code, data recipes, split specifications and evaluator for a pre-registered study. Five predictors are developed on declared development panels and compared with a common XGBoost reference on two lockboxes: **Lockbox A** (seven panels, primary test) and **Lockbox B** (three newly curated panels, replication).
+This repository holds the code, data recipes, split specifications and evaluator for a pre-registered study. Five predictors are developed on declared development panels and compared with a common XGBoost reference on two lockboxes: **Lockbox A** (seven panels, primary test) and **Lockbox B** (three newly curated panels, replication). A third confirmatory test, **Lockbox C** (four further newly curated panels), was registered separately as Part 2 and is reported on its own.
 
 | Item | Value |
 | --- | --- |
@@ -10,7 +10,9 @@ This repository holds the code, data recipes, split specifications and evaluator
 | OSF DOI | https://doi.org/10.17605/OSF.IO/5SBCK |
 | Protocol revision registered on OSF (full commit hash) | `06821c682666322dce217f542312dfa032d0baab` |
 | Release tag | `freeze-2026-11-24` (commit `db9d8ff2e1ad3fecbc36150368cfca1b154d054e`) |
-| Status | Registered on OSF on 13 November 2026. Release freeze recorded on 24 November 2026. Both one-shot lockbox runs were done and scored on 24 November 2026. Development results are in section 10 and lockbox results in section 11 |
+| Status | Registered on OSF on 13 November 2026. Release freeze recorded on 24 November 2026. Both one-shot lockbox runs were done and scored on 24 November 2026. Part 2 (Lockbox C) was registered on OSF on 10 December 2026 and run once and scored the same day. Development results are in section 10 and lockbox results in section 11 |
+| Part 2 registration (Lockbox C) | https://osf.io/cj9ta (registered 10 December 2026, 14:35 UTC). Exact registered text: [`protocol/PART2_REGISTRATION_AS_REGISTERED.md`](protocol/PART2_REGISTRATION_AS_REGISTERED.md) |
+| Part 2 release tags | `freeze-lockbox-c` (commit `03b592f50e83f91c93818cc12ed4a9e83d32b3eb`) and, for the extra comparators, `freeze-ext-2026-12-06` (commit `ed83d4c`) |
 
 ## Results so far
 
@@ -19,10 +21,14 @@ This repository holds the code, data recipes, split specifications and evaluator
 | Development panels (final code) | **4.24%** (95% CI 2.91 to 5.28); wins 9, ties 1, losses 0 | 10 | [`results/dev_final/DEV_RESULTS.md`](results/dev_final/DEV_RESULTS.md) |
 | **Lockbox A (primary test, H1)** | **3.52%** (95% CI 1.48 to 5.60); 6 of 7 studies won | 7 | [`results/lockbox_A/LOCKBOX_RESULTS.md`](results/lockbox_A/LOCKBOX_RESULTS.md) |
 | Lockbox B (replication, H1-B) | **16.78%** (95% CI 12.71 to 19.53); 3 of 3 studies won | 3 | [`results/lockbox_B/LOCKBOX_RESULTS.md`](results/lockbox_B/LOCKBOX_RESULTS.md) |
+| Lockbox C (third test, H1-C) | **2.29%** (95% CI -0.57 to 4.85); 3 of 4 studies won | 4 | [`results/lockbox_C/scores/LOCKBOX_C_SCORES.md`](results/lockbox_C/scores/LOCKBOX_C_SCORES.md) |
 
 - **H1 (Lockbox A):** the registered rule (point estimate above 2% and 95% interval above zero) is met. The interval's lower end is 1.48%, so it does not exclude a true gain of 2%. The episode-weighted gain is 2.39% (95% CI -0.38 to 4.77).
 - **H2 (Lockbox A):** none of the four other models beats XGBoost on average (mean gains -1.05% to -11.30%), and none is significant after the Holm adjustment.
 - **H1-B (Lockbox B):** the criterion is met, on three studies and 27 sites. Villa2024_ALK holds 84% of the episodes and gains only 3.0%; the episode-weighted gain is 6.22% (95% CI 2.74 to 8.91). All four other models and the plain RidgeSupports baseline (22.88%) also beat XGBoost on these small panels, so this shows SER beats the reference, not that SER is the best predictor. Lockbox A and B are never pooled.
+- **H1-C (Lockbox C):** registered reading **supportive, not confirmatory**. The point estimate is above 2% on four studies, but the 95% interval (-0.57 to 4.85) includes zero. One study carries the mean: Tangpeerachaikul2025_ROS1 gains 8.31%, the other three gain between -0.37% and 0.91%, and without Tangpeerachaikul2025_ROS1 the mean is 0.29% (95% CI -3.19 to 3.47).
+- **H2-C (Lockbox C):** SER minus RidgeSupports is 0.62 points (95% CI -2.90 to 6.65), so no clear difference. **H3-C:** the site-count rule picked the better method on 2 of 4 studies and its mean gain (1.53%) is below SER alone (2.29%): not supported.
+- **Extra comparators (Lockbox C, registered family of five, Holm):** a Gaussian process beats SER (SER minus GP -5.40 points, 95% CI -7.91 to -2.08, rejected); KNN is clearly worse than SER (rejected); RidgeTuned, SoftImpute and TabPFN show no clear difference from SER. So on Lockbox C SER's edge over XGBoost is small and not confirmed, and it is not the best predictor. Lockbox C is reported on its own and not pooled with A or B.
 - The first baseline development run D0 (13 Nov, code before amendments A1 to A4) is in [`results/dev/`](results/dev/) and gave the same development headline.
 
 Development numbers are evidence from the panels the models were built on. Only the lockbox runs test the registered hypotheses.
@@ -66,7 +72,7 @@ Four of the five candidates are retained as checkpoints for comparison; SER is t
 
 ## 3. Data roles
 
-The full archive inventory (59 folders) is in [`data_manifest/DATASETS.md`](data_manifest/DATASETS.md). Roles are declared in [`configs/panels.json`](configs/panels.json). **All 59 archive folders are in [`data/`](data/)** (index with sources: [`data/README.md`](data/README.md)); the seven Lockbox A panels were added after the lockbox runs were scored. The three Lockbox B panels are in [`data_lockbox_B/`](data_lockbox_B/), also added after scoring.
+The full archive inventory (59 folders) is in [`data_manifest/DATASETS.md`](data_manifest/DATASETS.md). Roles are declared in [`configs/panels.json`](configs/panels.json). **All 59 archive folders are in [`data/`](data/)** (index with sources: [`data/README.md`](data/README.md)); the seven Lockbox A panels were added after the lockbox runs were scored. The three Lockbox B panels are in [`data_lockbox_B/`](data_lockbox_B/), also added after scoring. The four Lockbox C panels are in [`data_lockbox_C/`](data_lockbox_C/), added after the Lockbox C run was scored (10 Dec 2026).
 
 | Role | Folders | Use |
 | --- | --- | --- |
@@ -74,6 +80,7 @@ The full archive inventory (59 folders) is in [`data_manifest/DATASETS.md`](data
 | Development stress tests | 4 (`Jung2025_ABL1`, `Chakraborty2024_SRC`, `Lee2026_EGFR`, `Oh2026_ALK`) | Small groups, sparse budgets, assay-specific failure modes |
 | **Lockbox A** | 7 (`An2023_EGFR`, `Abadie2026_EGFR`, `Bahcall2022_MET`, `Fujino2019_MET`, `Wylie2017_ABL1`, `Zhang2016_ALK`, `Gainor2016_ALK`) | Final evaluation only (primary hypothesis) |
 | **Lockbox B** (outside the 59 folders) | 3 (`Villa2024_ALK`, `Takei2025_ALK`, `Peng2024_ROS1`) | Final evaluation only (replication) |
+| **Lockbox C** (outside the 59 folders) | 4 (`Mologni2015_ALK`, `Nakazawa2025_FLT3`, `Tangpeerachaikul2025_ROS1`, `Lin2024_ALK`) | Final evaluation only (third test, Part 2) |
 | Feasibility and data intake | 39 | Earlier potency-transfer and intake work; outside model development and evaluation |
 | Literature references | 3 | Literature audit only |
 
@@ -99,6 +106,17 @@ Chosen to resemble Lockbox A and never scored by any model. Selection criteria, 
 | Takei ALK | 12 / 11 / 4 | EML4–ALK v1 Ba/F3 viability IC50, G1202R/I1171N compound mutants | Pharmaceutical Research 2025, Table II (10.1007/s11095-025-03916-1) | 2, 3 |
 | Peng ROS1 | 14 / 8 / 4 | SLC34A2–/CD74–ROS1 Ba/F3 proliferation IC50, each variant scaled by its own wild type | J Med Chem 2024, Table 6 (10.1021/acs.jmedchem.4c01205) | 2, 3 |
 
+### Lockbox C panels (Part 2)
+
+Four panels transcribed from open-access papers for the third test. Why these were admitted and which candidates were not is in [`protocol/LOCKBOX_C_INCLUSION_2026-12-06.md`](protocol/LOCKBOX_C_INCLUSION_2026-12-06.md), the eligibility rule in [`protocol/AMENDMENT_2026-12-06_LOCKBOX_C.md`](protocol/AMENDMENT_2026-12-06_LOCKBOX_C.md) and the build record in [`protocol/LOCKBOX_C_BUILD_2026-12-06.md`](protocol/LOCKBOX_C_BUILD_2026-12-06.md). The built panel folders were kept in `LockboxC_Data/`, next to the repository folder, until the run was scored; copies are now in `data_lockbox_C/`.
+
+| Panel | Variants / sites / drugs | Endpoint | Source | Budgets |
+| --- | --- | --- | --- | --- |
+| Mologni ALK | 8 / 6 / 6 | NPM/ALK Ba/F3 proliferation IC50 | Oncotarget 2015, Table 2 (10.18632/oncotarget.3122) | 2, 3 |
+| Nakazawa FLT3 | 31 / 18 / 3 | FLT3 mutant Ba/F3 growth IC50, each variant scaled by FLT3-ITD | OncoTargets and Therapy 2025, Table 1 (10.2147/OTT.S479519) | 2 |
+| Tangpeerachaikul ROS1 | 28 / 19 / 6 | CD74-ROS1 Ba/F3 viability IC50, resistant clones, scaled by the parental line | Molecular Cancer Therapeutics 2025, Supplementary Table S4 (10.1158/1535-7163.MCT-25-0025) | 2, 3 |
+| Lin ALK | 21 / 11 / 7 | EML4-ALK v1 Ba/F3 viability IC50 (lorlatinib left out: its reference value is a bound) | Cancer Discovery 2024, Supplementary Figure S4 (10.1158/2159-8290.CD-24-0231) | 2, 3 |
+
 ### Lockbox access policy
 
 - Until both lockboxes were scored, the response tables were **not committed**: `.gitignore` blocked them and only SHA-256 checksums were recorded. After the scoring (24 Nov 2026) the tables were added, Lockbox A panels in `data/` and Lockbox B in `data_lockbox_B/`, each with a checksum file. They are byte-identical to the archive folders that were hashed at the freeze, and `python integrity.py verify --archive-root data --lockbox-b-root data_lockbox_B` passes against `protocol/integrity_record.json`.
@@ -106,6 +124,7 @@ Chosen to resemble Lockbox A and never scored by any model. Selection criteria, 
 - Lockbox episodes are written to `lockbox_private/` (git-ignored) and joined to truth only inside the scoring step.
 - The runner refuses lockbox roles unless `--allow-lockbox` is given and an integrity record that matches the current code and data is supplied. Each lockbox is run once; a marker file blocks a second run. The evaluator needs `--score-lockbox`.
 - **Disclosure (state before the runs):** no model had been run on either lockbox, and no model result on either had been seen. Both runs were done on 24 Nov 2026 (section 11). The only looks at lockbox data before the runs were descriptive: cleaning and summary statistics of Lockbox B, and descriptive summaries of Lockbox A used to choose Lockbox B. See the OSF registration, section 2.
+- **Lockbox C (Part 2):** the same rules. The four panels were built and hashed on 6 Dec 2026, before any model ran on them. The run registry, the integrity record `protocol/integrity_record_lockbox_C.json` and the Part 2 text were committed and tagged `freeze-lockbox-c`, and Part 2 was registered on OSF (14:35 UTC on 10 Dec 2026) before the run started (start markers 14:43 UTC). After scoring, the tables were added in `data_lockbox_C/` with a checksum file; the repository copy passes `python integrity.py --registry lockbox_c/run_registry_lockbox_C.json verify --archive-root data --lockbox-b-root data_lockbox_C --record protocol/integrity_record_lockbox_C.json`. The registration lists what was seen before the run, including a rehearsal of the run procedure on Lockbox B (Takei2025_ALK) (disclosure 7).
 
 ---
 
@@ -141,18 +160,21 @@ kinase-profile-inference/
 ├── requirements.txt             minimum package versions
 ├── requirements-lock.txt        exact package versions at the freeze
 │
-├── protocol/                    study design PDF, OSF pre-registration text and amendments, DEVELOPMENT_LOG.md, integrity_record.json
+├── protocol/                    study design PDF, OSF pre-registration text, amendments and addenda, Part 2 (Lockbox C) registration, DEVELOPMENT_LOG.md, integrity records
 ├── data_manifest/               DATASETS.md: the role of each of the 59 archive folders
 ├── data/                        all 59 archive study folders (52 development, intake, literature; 7 Lockbox A), README.md, CHECKSUMS.sha256
 ├── data_lockbox_B/              the 3 Lockbox B panels, transcription specs, similarity table, CHECKSUMS.sha256
+├── data_lockbox_C/              the 4 Lockbox C panels, transcription specs, similarity table, CHECKSUMS.sha256
 ├── configs/
 │   ├── panels.json              panel registry: role, root, format, declared sizes for every panel
 │   └── models.json              every numerical model setting (frozen at the release freeze)
 ├── splits/                      deterministic fold and episode specifications (development only)
 ├── models/                      MODEL_CARD.md: what each model is, its settings, its development numbers
-├── results/                     summary tables from evaluator runs: dev (D0), dev_final, lockbox_A, lockbox_B
+├── results/                     summary tables from evaluator runs: dev (D0), dev_final, lockbox_A, lockbox_B, lockbox_C (with RUN_NOTES.md and run_record/)
 ├── dev_tools/                   development-only scripts: diagnostics, artificial stress bank, replay experiments, report generator
 ├── tests/                       unit and end-to-end tests on synthetic panels
+├── ext/                         extra comparators (RidgeTuned, SoftImpute, KNN, GP, TabPFN): code, fixed settings, development results (tag freeze-ext-2026-12-06)
+├── lockbox_c/                   Lockbox C: run registry, panel list, scoring script for H1-C to H3-C, environment recorder, tests
 │
 ├── data_pipeline.py             ingestion, scale transform, folds, episodes, hashes
 ├── core_models.py               XGBoost, SER, CovarianceLocalMedian, SAER-7g, AlignedAddAudit, NestedAligned, plain baselines
@@ -169,7 +191,7 @@ The Python modules stay in the repository root on purpose: the integrity record 
 
 Git-ignored: `runs/` (raw predictions, large and regenerable; their hashes are recorded), `lockbox_private/` (lockbox episode lists), `__pycache__/`.
 
-All 59 archive folders are in `data/` and the three Lockbox B panels in `data_lockbox_B/`, byte-identical to the archive folders that were hashed at the freeze. `--archive-root data --lockbox-b-root data_lockbox_B` therefore works for every run and for `integrity.py verify`. The 24 Nov 2026 freeze and lockbox runs used the original archive folder next to the repository.
+All 59 archive folders are in `data/` and the three Lockbox B panels in `data_lockbox_B/`, byte-identical to the archive folders that were hashed at the freeze. `--archive-root data --lockbox-b-root data_lockbox_B` therefore works for every run and for `integrity.py verify`. The four Lockbox C panels are in `data_lockbox_C/` (use `--lockbox-b-root data_lockbox_C`; the Lockbox C run registry reuses the role name `lockbox_B`). The 24 Nov 2026 freeze and lockbox runs used the original archive folder next to the repository.
 
 ---
 
@@ -206,6 +228,8 @@ python evaluator.py --runs runs/lockbox_B --archive-root <data> --lockbox-b-root
 `<data>` is `data` and `<LockboxB_Data>` is `data_lockbox_B` (both in this repository). The 24 Nov 2026 freeze and lockbox runs used the original archive folder next to the repository.
 
 Operational note on the 24 Nov 2026 lockbox runs: to save time, Lockbox A ran as three parallel parts by panel (`--panels`, separate `--out` folders `runs/lockbox_A1`, `A2`, `A3`) and Lockbox B as one part. Each panel and budget was run exactly once, each part passed the integrity gate and wrote its own one-shot marker, and the parts were copied into one folder per lockbox for scoring.
+
+Lockbox C (10 Dec 2026) was run with the commands in section 7 of the registration ([`protocol/PART2_REGISTRATION_AS_REGISTERED.md`](protocol/PART2_REGISTRATION_AS_REGISTERED.md)): one frozen run per panel in the repository `.venv` (four parallel processes, separate `--out` folders), one run of the extra comparators for all panels in the system Python (the only environment with `tabpfn`), then merge, evaluator, comparator table, scoring script and environment records. Each panel and budget was run once. Details, the frozen-code errors on one panel and the checksums of the prediction files are in [`results/lockbox_C/RUN_NOTES.md`](results/lockbox_C/RUN_NOTES.md).
 
 Building a Lockbox B panel from a transcribed table:
 
@@ -254,10 +278,20 @@ Use separate commits for: study design, development-data recipes, matched refere
 | Evaluator + output schema | part of the code bundle (`evaluator.py`) |
 | Lockbox A predictions, part A1 / A2 / A3 | `85b4b2d50c5b040256ab21481b9df3689783ec49050bbae66549676575f3ed5f` / `1b35fd1925f26b91e68f1a1a96beeefb11a655a74f172757ac31a570aad22852` / `e1826e13b1942c7ac6d04dece3f701e877217194914e90e4983d7bd40af3779d` |
 | Lockbox B predictions | `67f2ad2b60c1f587e9454e147e54271322ea93c340f1cc263a95263ad6faffb1` |
+| Lockbox C data bundle (now in `data_lockbox_C/`) | `70c94cde2258c83c5ccb4ce2ba2523fe6c02fb434e43d34c887fbd6a0ba4684f` |
+| Lockbox C episode manifest | `e2343c918e7aa987959ba8b3d64f59f9efddee8fdab09044fb7b0e93272a8234` |
+| Part 2 integrity record `protocol/integrity_record_lockbox_C.json` (tag `freeze-lockbox-c`) | `0fc7a6d3f4b26e67d4d73fba3dd9aca13578007fd1758f00a4ed3a270d81d9df` |
+| Extension code bundle (tag `freeze-ext-2026-12-06`) | `60202902c3a9e19f01d2f66d41965ba88c2437a77d8dec65c54f63b3c882d02d` |
+| Extension integrity record `protocol/ext_integrity_record.json` | `224af8f43ccf875ddb82666b2dc8f5107fa3d2328f6287956e37b7b5a67df33d` |
+| TabPFN weights `tabpfn-v3.5-20260909.safetensors` | `ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3` |
+| Part 2 text as registered on OSF (`protocol/PART2_REGISTRATION_AS_REGISTERED.md`) | `465e38806f7b392f01a8f82d8822efca7f0c9ede4e8c1034a4b31bcfd045e03a` |
+| Lockbox C frozen predictions (`integrity.py hash-dir` of the 14 prediction and decision files; per-file lists in `results/lockbox_C/run_record/`) | `d98be4582a4bccc98c71d16f9c219ebbb9a7445cbd367d54cd80dc234e780245` |
 
 `integrity.py verify` recomputes these and compares them with `protocol/integrity_record.json`. The freeze hashes were committed and tagged on GitHub before the lockbox runs; the OSF copy of them was not made before the runs (development log D10).
 
 All four lockbox start markers (`runs/lockbox_*/LOCKBOX_RUN_STARTED.json`) carry the same code bundle hash as the record and the same start time, 2026-11-24 12:54:15 UTC (18:24 IST).
+
+The Lockbox C start markers (`results/lockbox_C/run_record/`) carry the same frozen code bundle hash. The four frozen runs started at 2026-12-10 14:43:31 UTC and the extension run at 14:43:29 UTC (20:13 IST), after the OSF registration of Part 2 at 14:35:11 UTC.
 
 ---
 
@@ -306,9 +340,9 @@ Everything else is in:
 
 ---
 
-## 11. Lockbox results (one-shot runs, 24 Nov 2026)
+## 11. Lockbox results (one-shot runs: A and B on 24 Nov 2026, C on 10 Dec 2026)
 
-Both lockboxes were run once on the frozen code (tag `freeze-2026-11-24`, code bundle `a74a4b61...`) and scored once: 19 panel-budget runs, 23,687 episodes, no failed episodes, no errors. Full reports are in [`results/lockbox_A/LOCKBOX_RESULTS.md`](results/lockbox_A/LOCKBOX_RESULTS.md) and [`results/lockbox_B/LOCKBOX_RESULTS.md`](results/lockbox_B/LOCKBOX_RESULTS.md); the raw evaluator output (`results.json`, `panel_budget_table.csv`, including T1 to T4) sits beside each. Lockbox A and Lockbox B are never pooled.
+Both lockboxes were run once on the frozen code (tag `freeze-2026-11-24`, code bundle `a74a4b61...`) and scored once: 19 panel-budget runs, 23,687 episodes, no failed episodes, no errors. Full reports are in [`results/lockbox_A/LOCKBOX_RESULTS.md`](results/lockbox_A/LOCKBOX_RESULTS.md) and [`results/lockbox_B/LOCKBOX_RESULTS.md`](results/lockbox_B/LOCKBOX_RESULTS.md); the raw evaluator output (`results.json`, `panel_budget_table.csv`, including T1 to T4) sits beside each. Lockbox A and Lockbox B are never pooled. Lockbox C (Part 2) was run and scored separately; it is reported after Lockbox B below.
 
 ### Lockbox A (H1, primary test: 7 studies, 248 sites, 21,066 episodes)
 
@@ -375,11 +409,58 @@ What to keep in mind when reading Lockbox B:
 - The Holm family is registered for Lockbox A only (H2); the same table on Lockbox B is descriptive.
 - All three Lockbox B panels have censored values. On the episodes with no censored values the SER gains were 5.15, 20.97, 7.00, 50.46, -1.21 and 3.70 (Peng k = 2, 3; Takei k = 2, 3; Villa k = 2, 3). The sign of every gain is unchanged; the size changed most for Peng at k = 2 (10.66% in the full data) and Villa at k = 3 (7.07%).
 
+### Lockbox C (Part 2: H1-C, H2-C, H3-C; 4 studies, 54 sites, 9,558 episodes)
+
+Run once on the frozen code (tag `freeze-2026-11-24`, code bundle `a74a4b61...`; extra comparators from tag `freeze-ext-2026-12-06`) after Part 2 was registered on OSF, and scored once: 7 panel-budget runs. Frozen-code errors on one panel are described below; no other episode failed. Reports: [`results/lockbox_C/scores/LOCKBOX_C_SCORES.md`](results/lockbox_C/scores/LOCKBOX_C_SCORES.md) (H1-C to H3-C), [`results/lockbox_C/ext_paired/paired_vs_ser.md`](results/lockbox_C/ext_paired/paired_vs_ser.md) (comparators), [`results/lockbox_C/RUN_NOTES.md`](results/lockbox_C/RUN_NOTES.md) (run record); the raw evaluator output is beside them.
+
+| Quantity (H1-C) | Value |
+| --- | --- |
+| Equal-study mean gain, SER vs XGBoost | **2.29%** (95% CI -0.57 to 4.85) |
+| Registered reading | **supportive, not confirmatory**: point estimate above 2% and at least three studies, but the interval includes zero |
+| Median study gain | 0.62% |
+| Leave-one-study-out | 0.29% to 3.18% |
+| Site-weighted | 3.25% (95% CI 0.53 to 5.78) |
+| Episode-weighted | 3.07% (95% CI 0.37 to 5.43) |
+| Studies won / tied / lost | 3 / 0 / 1 |
+| Descriptive: without the two ALK panels (2 studies) | 4.61% (95% CI 0.92 to 8.04) |
+
+| Study | Sites | SER gain, k = 2 (%) | SER gain, k = 3 (%) | Study gain (%) | RidgeSupports study gain (%) |
+| --- | --- | --- | --- | --- | --- |
+| Lin2024_ALK | 11 | -0.78 | 1.42 | 0.32 | 1.57 |
+| Mologni2015_ALK | 6 | -3.68 | 2.95 | -0.37 | -4.68 |
+| Nakazawa2025_FLT3 | 18 | 0.91 | - | 0.91 | 4.60 |
+| Tangpeerachaikul2025_ROS1 | 19 | 7.23 | 9.38 | 8.31 | 5.19 |
+
+**H2-C (SER minus RidgeSupports):** 0.62 points (95% CI -2.90 to 6.65), registered reading no clear difference (SER 2.29%, RidgeSupports 1.67%).
+
+**H3-C (rule: RidgeSupports if 11 or fewer sites, else SER; never confirmatory):** the rule picked the better method on 2 of 4 studies (Lin2024_ALK and Tangpeerachaikul2025_ROS1; wrong on Mologni2015_ALK and Nakazawa2025_FLT3). Mean gain: rule 1.53%, always SER 2.29%, always RidgeSupports 1.67%. Registered reading: not supported. Descriptive thresholds: T = 10 right on 1 of 4 (rule mean 1.22%), T = 12 right on 2 of 4 (1.53%).
+
+**Extra comparators (registered family of five, Holm adjustment):**
+
+| Method | Own gain over XGBoost (%) | SER minus method (points, 95% CI) | p | Reading | Holm |
+| --- | --- | --- | --- | --- | --- |
+| GP | 7.70 | -5.40 (-7.91 to -2.08) | 0.003 | method better | rejected |
+| KNN | -24.74 | 27.04 (15.09 to 47.92) | < 0.001 | SER better | rejected |
+| RidgeTuned | 0.17 | 2.12 (-2.15 to 6.59) | 0.321 | no clear difference | not rejected |
+| SoftImpute | -2.44 | 4.73 (-0.12 to 11.80) | 0.056 | no clear difference | not rejected |
+| TabPFN | 3.28 | -0.99 (-5.49 to 6.05) | 0.759 | no clear difference | not rejected |
+
+Descriptive, outside the family: QueryMedian -27.79% (SER better), SAER-7g 5.61%, NestedAligned 3.40%, AlignedAddAudit 1.81%, CovarianceLocalMedian -0.83% (all no clear difference from SER; incomplete on Mologni2015_ALK, see below).
+
+What to keep in mind when reading Lockbox C:
+
+- Four studies and 54 sites. One study carries the mean: without Tangpeerachaikul2025_ROS1 the equal-study gain is 0.29% (95% CI -3.19 to 3.47), and the other three studies gain between -0.37% and 0.91%.
+- The registered Gaussian-process comparator beats SER here, so this result supports "SER is slightly better than the matched XGBoost reference on average", not "SER is the best predictor". The H1-C reading is "supportive", not "confirmed".
+- "Won" counts any study with a gain above zero (Lin2024_ALK gains 0.32%); the count is descriptive.
+- **Frozen-code errors on Mologni2015_ALK.** SAER-7g, AlignedAddAudit and NestedAligned raised errors on 180 of 480 episodes (all in fold 0) at both budgets, and CovarianceLocalMedian failed on 180 episodes (also fold 0) at k = 3. The errors are a Gaussian-mixture fit given one sample (k = 2 and 3) and "insufficient eligible training profiles" (CovarianceLocalMedian, k = 3). Under the registered rule these rows are reported as failed and the summaries as incomplete; they are computed on the 300 episodes that ran. SER, XGBoost, RidgeSupports, QueryMedian and the five extra comparators have no failed episode, so H1-C, H2-C and H3-C are not affected.
+
 ### What differed from the plan
 
 - **Freeze record.** The registration (section 10.2) asks for the freeze to be recorded on GitHub and OSF before the lockbox runs. The commit, tag and push to GitHub were done by 18:17 IST on 24 Nov (the GitHub timestamps show the exact time); the first lockbox start marker is 18:24 IST. The OSF copy of the freeze hashes was not made before the runs.
 - **Artificial stress bank.** The development plan (log D8) included a full pass of the 400-study artificial bank with the final code before the freeze. It was not run. What exists is the first slice of about 60 studies (117 scored runs, no crash, no harm) from before the amendments (D5), and the 47-study revision experiments that tested A1 to A3 (D6, D7). The bank is not part of any hypothesis.
 - **Parallel parts.** Lockbox A ran as three parallel parts by panel (see section 7). Panels, budgets and settings were unchanged.
+- **Lockbox C dates.** The Part 2 registration planned the run for later in December; the dates were moved up and the run was done on 10 Dec 2026, right after registration (disclosure 8 in the registration). The inclusion record is dated 6 Dec 2026 and no candidate was added after it.
+- **Lockbox C environments.** As registered, the frozen steps ran in the repository `.venv` and only the extra-comparator prediction step ran in the system Python (TabPFN is installed only there); the environment records are in `results/lockbox_C/`.
 
 ---
 
@@ -387,4 +468,4 @@ What to keep in mind when reading Lockbox B:
 
 - Citation: `<TO BE ADDED AT RELEASE>`
 - Code licence: `<CHOOSE, for example MIT or Apache-2.0>`
-- Source datasets keep their original licences and terms; see `data/README.md` and `data_manifest/`. The licences were not checked folder by folder. Lockbox B source tables are from open-access papers (CC BY).
+- Source datasets keep their original licences and terms; see `data/README.md` and `data_manifest/`. The licences were not checked folder by folder. Lockbox B source tables are from open-access papers (CC BY). The Lockbox C sources have different licences (Mologni CC BY, Nakazawa CC BY-NC, Lin and Tangpeerachaikul CC BY-NC-ND 4.0); `data_lockbox_C/README.md` lists them, and each source should be checked before a table is reused outside this study.
