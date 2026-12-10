@@ -1,0 +1,28 @@
+{
+  "seed": 20261112,
+  "methods": [
+    "XGBoost",
+    "SAER-7g",
+    "AlignedAddAudit",
+    "NestedAligned",
+    "CovarianceLocalMedian",
+    "SER",
+    "QueryMedian",
+    "RidgeSupports"
+  ],
+  "roles": [
+    "lockbox_B"
+  ],
+  "runs": [
+    {
+      "file": "Nakazawa2025_FLT3_k2_predictions.csv.gz",
+      "episodes": 93,
+      "panel": "Nakazawa2025_FLT3",
+      "k": 2,
+      "seconds": 3480.9,
+      "failures": {}
+    }
+  ],
+  "errors": [],
+  "predictions_sha256": "ca0dc2f6079069464af189b26217c20e9c7d8075ec7c218fac5251accce489ba"
+}

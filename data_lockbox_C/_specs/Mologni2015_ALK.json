@@ -1,0 +1,115 @@
+{
+  "study": "Mologni2015_ALK",
+  "kinase": "ALK",
+  "source": {
+    "citation": "Mologni et al. 2015, NPM/ALK mutants resistant to ASP3026 display variable sensitivity to alternative ALK inhibitors but succumb to the novel compound PF-06463922. Oncotarget",
+    "doi": "10.18632/oncotarget.3122",
+    "pmcid": "PMC4467397",
+    "table": "Table 2: IC50 values (nM) of parental and NPM/ALK-transfected Ba/F3 cells treated with the indicated inhibitors",
+    "assay": "Ba/F3 cell proliferation; wild-type or mutant NPM/ALK",
+    "licence": "CC BY"
+  },
+  "drugs": [
+    "asp3026",
+    "brigatinib",
+    "alectinib",
+    "crizotinib",
+    "ceritinib",
+    "lorlatinib"
+  ],
+  "modes": [
+    "ATP-site",
+    "ATP-site",
+    "ATP-site",
+    "ATP-site",
+    "ATP-site",
+    "ATP-site"
+  ],
+  "unit": "nM",
+  "native_label": "WT",
+  "site_rule": "first_position",
+  "rows": [
+    [
+      "WT",
+      "70",
+      "6.7",
+      "3.8",
+      "41",
+      "21",
+      "1.2"
+    ],
+    [
+      "G1128S",
+      "1022",
+      "4.9",
+      "8.2",
+      "140",
+      "102",
+      "12"
+    ],
+    [
+      "C1156F",
+      "1293",
+      "143",
+      "149",
+      "80",
+      "217",
+      "183"
+    ],
+    [
+      "I1171N",
+      "519",
+      "35",
+      "108",
+      "251",
+      "187",
+      "11"
+    ],
+    [
+      "I1171T",
+      "445",
+      "51",
+      "73",
+      "95",
+      "82",
+      "173"
+    ],
+    [
+      "F1174I",
+      "184",
+      "6.2",
+      "3.2",
+      "48",
+      "13",
+      "2.2"
+    ],
+    [
+      "N1178H",
+      "169",
+      "17",
+      "4.5",
+      "47",
+      "42",
+      "2.9"
+    ],
+    [
+      "E1210K",
+      "748",
+      "103",
+      "120",
+      "99",
+      "187",
+      "67"
+    ],
+    [
+      "C1156F/D1203N",
+      "2809",
+      "67",
+      "15",
+      "570",
+      "254",
+      "64"
+    ]
+  ],
+  "note": "Source columns ASP3026, AP26113, alectinib, crizotinib, ceritinib, PF-06463922; AP26113 is brigatinib and PF-06463922 is lorlatinib. Cells are mean ± SD; the mean is used. All values exact. The 'Parental (+IL3)' row (Ba/F3 without ALK) is not a variant and is not used. C1156F/D1203N takes site 1156 (first-listed position)."
+}

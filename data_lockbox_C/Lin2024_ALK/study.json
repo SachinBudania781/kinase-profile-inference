@@ -1,0 +1,40 @@
+{
+  "study": "Lin2024_ALK",
+  "kinase": "ALK",
+  "source": {
+    "citation": "Lin et al. 2024, NVL-655 Is a Selective and Brain-Penetrant Inhibitor of Diverse ALK-Mutant Oncoproteins, Including Lorlatinib-Resistant Compound Mutations. Cancer Discovery",
+    "doi": "10.1158/2159-8290.CD-24-0231",
+    "pmcid": "PMC11609626",
+    "table": "Supplementary Figure S4 (table with selectable text, PDF page 5): potency in cell viability assay (IC50 nmol/L), Ba/F3 EML4-ALK v1 rows",
+    "assay": "Ba/F3 EML4-ALK variant 1 cell viability; geometric mean of n repeats",
+    "licence": "CC BY-NC-ND 4.0"
+  },
+  "ser": {
+    "table": "SER_responses.csv",
+    "drugs": [
+      "crizotinib",
+      "ceritinib",
+      "alectinib",
+      "brigatinib",
+      "ensartinib",
+      "zotizalkib",
+      "nvl-655"
+    ],
+    "modes": [
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site"
+    ],
+    "response": "log10 mutant/native IC50",
+    "censor": {
+      "-1": "upper_bound",
+      "0": "exact",
+      "1": "lower_bound"
+    }
+  },
+  "note": "Only the Ba/F3 EML4-ALK v1 rows are used (the only single cell system with at least 8 variants and every inhibitor measured). Lorlatinib is left out: its reference value is a bound (< 3.64), and build_lockbox_panel.py refuses to scale an inhibitor whose reference is censored. The other three bounds in the source (NVL-655 on G1202R, ceritinib on L1198F, alectinib on G1202R/L1196M) are kept as bounds. Cells are geometric mean x/divide SD (n); the geometric mean is used. Site rule: compound mutants share the G1202R or I1171N background, so the position of the added (last-listed) mutation is used."
+}

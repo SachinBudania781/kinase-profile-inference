@@ -1,0 +1,16 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "packages": {
+    "numpy": "2.3.0",
+    "scipy": "1.15.3",
+    "pandas": "2.3.0",
+    "sklearn": "1.7.0",
+    "xgboost": "3.4.1",
+    "torch": "2.7.1+cpu",
+    "tabpfn": "10.3.0"
+  },
+  "frozen_code_bundle_sha256": "a74a4b61178ed5baaaf96081af61409105627e3dad05f2a7485c10fb13a5bb58",
+  "ext_bundle_sha256": "60202902c3a9e19f01d2f66d41965ba88c2437a77d8dec65c54f63b3c882d02d"
+}

@@ -1,0 +1,45 @@
+{
+  "seed": 20261112,
+  "methods": [
+    "XGBoost",
+    "SAER-7g",
+    "AlignedAddAudit",
+    "NestedAligned",
+    "CovarianceLocalMedian",
+    "SER",
+    "QueryMedian",
+    "RidgeSupports"
+  ],
+  "roles": [
+    "lockbox_B"
+  ],
+  "runs": [
+    {
+      "file": "Mologni2015_ALK_k2_predictions.csv.gz",
+      "episodes": 480,
+      "panel": "Mologni2015_ALK",
+      "k": 2,
+      "seconds": 3284.2,
+      "failures": {
+        "SAER-7g": 180,
+        "AlignedAddAudit": 180,
+        "NestedAligned": 180
+      }
+    },
+    {
+      "file": "Mologni2015_ALK_k3_predictions.csv.gz",
+      "episodes": 480,
+      "panel": "Mologni2015_ALK",
+      "k": 3,
+      "seconds": 869.4,
+      "failures": {
+        "SAER-7g": 180,
+        "AlignedAddAudit": 180,
+        "NestedAligned": 180,
+        "CovarianceLocalMedian": 180
+      }
+    }
+  ],
+  "errors": [],
+  "predictions_sha256": "f32f38ace1e5e3eeabe6cc9bef43b8cecac0e915adc95f35c1b4c86cedea74c7"
+}

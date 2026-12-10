@@ -1,0 +1,38 @@
+{
+  "study": "Mologni2015_ALK",
+  "kinase": "ALK",
+  "source": {
+    "citation": "Mologni et al. 2015, NPM/ALK mutants resistant to ASP3026 display variable sensitivity to alternative ALK inhibitors but succumb to the novel compound PF-06463922. Oncotarget",
+    "doi": "10.18632/oncotarget.3122",
+    "pmcid": "PMC4467397",
+    "table": "Table 2: IC50 values (nM) of parental and NPM/ALK-transfected Ba/F3 cells treated with the indicated inhibitors",
+    "assay": "Ba/F3 cell proliferation; wild-type or mutant NPM/ALK",
+    "licence": "CC BY"
+  },
+  "ser": {
+    "table": "SER_responses.csv",
+    "drugs": [
+      "asp3026",
+      "brigatinib",
+      "alectinib",
+      "crizotinib",
+      "ceritinib",
+      "lorlatinib"
+    ],
+    "modes": [
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site"
+    ],
+    "response": "log10 mutant/native IC50",
+    "censor": {
+      "-1": "upper_bound",
+      "0": "exact",
+      "1": "lower_bound"
+    }
+  },
+  "note": "Source columns ASP3026, AP26113, alectinib, crizotinib, ceritinib, PF-06463922; AP26113 is brigatinib and PF-06463922 is lorlatinib. Cells are mean \u00b1 SD; the mean is used. All values exact. The 'Parental (+IL3)' row (Ba/F3 without ALK) is not a variant and is not used. C1156F/D1203N takes site 1156 (first-listed position)."
+}

@@ -1,0 +1,267 @@
+{
+  "seed": 20261112,
+  "draws": 10000,
+  "studies": [
+    "Lin2024_ALK",
+    "Mologni2015_ALK",
+    "Nakazawa2025_FLT3",
+    "Tangpeerachaikul2025_ROS1"
+  ],
+  "sites": {
+    "Mologni2015_ALK": 6,
+    "Nakazawa2025_FLT3": 18,
+    "Tangpeerachaikul2025_ROS1": 19,
+    "Lin2024_ALK": 11
+  },
+  "budgets": {
+    "Lin2024_ALK": [
+      2,
+      3
+    ],
+    "Mologni2015_ALK": [
+      2,
+      3
+    ],
+    "Nakazawa2025_FLT3": [
+      2
+    ],
+    "Tangpeerachaikul2025_ROS1": [
+      2,
+      3
+    ]
+  },
+  "H1_C": {
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "gain_percent": 2.29335861161712,
+    "ci95": [
+      -0.5654231971422004,
+      4.850481660835854
+    ],
+    "reading": "supportive",
+    "criteria": {
+      "point_above_2": true,
+      "interval_above_zero": false,
+      "at_least_three_studies": true
+    },
+    "per_study_gain": {
+      "Lin2024_ALK": 0.32187088810359293,
+      "Mologni2015_ALK": -0.3650254227040284,
+      "Nakazawa2025_FLT3": 0.9106990777597361,
+      "Tangpeerachaikul2025_ROS1": 8.305889903309179
+    }
+  },
+  "H2_C": {
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_ridge": 0.623559524757679,
+    "ci95": [
+      -2.9013691937689696,
+      6.651028195531831
+    ],
+    "p_two_sided": 0.682099990001,
+    "reading": "no clear difference",
+    "ser_gain": 2.29335861161712,
+    "ridge_gain": 1.669799086859441
+  },
+  "H3_C": {
+    "threshold": 11,
+    "tolerance": 1.0,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "sites": {
+      "Lin2024_ALK": 11,
+      "Mologni2015_ALK": 6,
+      "Nakazawa2025_FLT3": 18,
+      "Tangpeerachaikul2025_ROS1": 19
+    },
+    "picks": {
+      "Lin2024_ALK": "RidgeSupports",
+      "Mologni2015_ALK": "RidgeSupports",
+      "Nakazawa2025_FLT3": "SER",
+      "Tangpeerachaikul2025_ROS1": "SER"
+    },
+    "pick_gain": {
+      "Lin2024_ALK": 1.5702767398480566,
+      "Mologni2015_ALK": -4.675496354976224,
+      "Nakazawa2025_FLT3": 0.9106990777597361,
+      "Tangpeerachaikul2025_ROS1": 8.305889903309179
+    },
+    "ser_gain": {
+      "Lin2024_ALK": 0.32187088810359293,
+      "Mologni2015_ALK": -0.3650254227040284,
+      "Nakazawa2025_FLT3": 0.9106990777597361,
+      "Tangpeerachaikul2025_ROS1": 8.305889903309179
+    },
+    "ridge_gain": {
+      "Lin2024_ALK": 1.5702767398480566,
+      "Mologni2015_ALK": -4.675496354976224,
+      "Nakazawa2025_FLT3": 4.598994639292766,
+      "Tangpeerachaikul2025_ROS1": 5.185421323273166
+    },
+    "right_pick": {
+      "Lin2024_ALK": true,
+      "Mologni2015_ALK": false,
+      "Nakazawa2025_FLT3": false,
+      "Tangpeerachaikul2025_ROS1": true
+    },
+    "right_picks": 2,
+    "of": 4,
+    "rule_mean_gain": 1.527842341485187,
+    "always_ser_mean_gain": 2.29335861161712,
+    "always_ridge_mean_gain": 1.669799086859441,
+    "rule_minus_ser": {
+      "estimate": -0.7655162701319331,
+      "ci95": [
+        -5.119763554520723,
+        1.347866960950685
+      ]
+    },
+    "rule_minus_ridge": {
+      "estimate": -0.14195674537425407,
+      "ci95": [
+        -2.8711926717028633,
+        4.223428850320106
+      ]
+    },
+    "reading": "not supported"
+  },
+  "H3_C_descriptive_thresholds": {
+    "T=10": {
+      "threshold": 10,
+      "tolerance": 1.0,
+      "studies": [
+        "Lin2024_ALK",
+        "Mologni2015_ALK",
+        "Nakazawa2025_FLT3",
+        "Tangpeerachaikul2025_ROS1"
+      ],
+      "sites": {
+        "Lin2024_ALK": 11,
+        "Mologni2015_ALK": 6,
+        "Nakazawa2025_FLT3": 18,
+        "Tangpeerachaikul2025_ROS1": 19
+      },
+      "picks": {
+        "Lin2024_ALK": "SER",
+        "Mologni2015_ALK": "RidgeSupports",
+        "Nakazawa2025_FLT3": "SER",
+        "Tangpeerachaikul2025_ROS1": "SER"
+      },
+      "pick_gain": {
+        "Lin2024_ALK": 0.32187088810359293,
+        "Mologni2015_ALK": -4.675496354976224,
+        "Nakazawa2025_FLT3": 0.9106990777597361,
+        "Tangpeerachaikul2025_ROS1": 8.305889903309179
+      },
+      "ser_gain": {
+        "Lin2024_ALK": 0.32187088810359293,
+        "Mologni2015_ALK": -0.3650254227040284,
+        "Nakazawa2025_FLT3": 0.9106990777597361,
+        "Tangpeerachaikul2025_ROS1": 8.305889903309179
+      },
+      "ridge_gain": {
+        "Lin2024_ALK": 1.5702767398480566,
+        "Mologni2015_ALK": -4.675496354976224,
+        "Nakazawa2025_FLT3": 4.598994639292766,
+        "Tangpeerachaikul2025_ROS1": 5.185421323273166
+      },
+      "right_pick": {
+        "Lin2024_ALK": false,
+        "Mologni2015_ALK": false,
+        "Nakazawa2025_FLT3": false,
+        "Tangpeerachaikul2025_ROS1": true
+      },
+      "right_picks": 1,
+      "of": 4,
+      "rule_mean_gain": 1.215740878549071,
+      "always_ser_mean_gain": 2.29335861161712,
+      "always_ridge_mean_gain": 1.669799086859441
+    },
+    "T=12": {
+      "threshold": 12,
+      "tolerance": 1.0,
+      "studies": [
+        "Lin2024_ALK",
+        "Mologni2015_ALK",
+        "Nakazawa2025_FLT3",
+        "Tangpeerachaikul2025_ROS1"
+      ],
+      "sites": {
+        "Lin2024_ALK": 11,
+        "Mologni2015_ALK": 6,
+        "Nakazawa2025_FLT3": 18,
+        "Tangpeerachaikul2025_ROS1": 19
+      },
+      "picks": {
+        "Lin2024_ALK": "RidgeSupports",
+        "Mologni2015_ALK": "RidgeSupports",
+        "Nakazawa2025_FLT3": "SER",
+        "Tangpeerachaikul2025_ROS1": "SER"
+      },
+      "pick_gain": {
+        "Lin2024_ALK": 1.5702767398480566,
+        "Mologni2015_ALK": -4.675496354976224,
+        "Nakazawa2025_FLT3": 0.9106990777597361,
+        "Tangpeerachaikul2025_ROS1": 8.305889903309179
+      },
+      "ser_gain": {
+        "Lin2024_ALK": 0.32187088810359293,
+        "Mologni2015_ALK": -0.3650254227040284,
+        "Nakazawa2025_FLT3": 0.9106990777597361,
+        "Tangpeerachaikul2025_ROS1": 8.305889903309179
+      },
+      "ridge_gain": {
+        "Lin2024_ALK": 1.5702767398480566,
+        "Mologni2015_ALK": -4.675496354976224,
+        "Nakazawa2025_FLT3": 4.598994639292766,
+        "Tangpeerachaikul2025_ROS1": 5.185421323273166
+      },
+      "right_pick": {
+        "Lin2024_ALK": true,
+        "Mologni2015_ALK": false,
+        "Nakazawa2025_FLT3": false,
+        "Tangpeerachaikul2025_ROS1": true
+      },
+      "right_picks": 2,
+      "of": 4,
+      "rule_mean_gain": 1.527842341485187,
+      "always_ser_mean_gain": 2.29335861161712,
+      "always_ridge_mean_gain": 1.669799086859441
+    }
+  },
+  "H1_C_without_ALK": {
+    "available": true,
+    "studies": [
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "left_out": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK"
+    ],
+    "gain_percent": 4.608294490534457,
+    "ci95": [
+      0.9226740554522794,
+      8.042913173704138
+    ],
+    "note": "descriptive; same draws as H1-C"
+  },
+  "failed_episodes": {
+    "SER": {},
+    "RidgeSupports": {}
+  },
+  "partial_rehearsal": false
+}

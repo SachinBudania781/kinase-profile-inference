@@ -1,0 +1,38 @@
+{
+  "study": "Tangpeerachaikul2025_ROS1",
+  "kinase": "ROS1",
+  "source": {
+    "citation": "Tangpeerachaikul et al. 2025, Zidesamtinib Selective Targeting of Diverse ROS1 Drug-Resistant Mutations. Molecular Cancer Therapeutics",
+    "doi": "10.1158/1535-7163.MCT-25-0025",
+    "pmcid": "PMC12214885",
+    "table": "Supplementary Table S4, lower block: IC50 (nM) not adjusted for plasma protein binding, resistant Ba/F3 CD74-ROS1 clones from the ENU screen",
+    "assay": "Ba/F3 CD74-ROS1 clones, 3-day viability; geometric mean of 2 to 4 repeats",
+    "licence": "CC BY-NC-ND 4.0"
+  },
+  "ser": {
+    "table": "SER_responses.csv",
+    "drugs": [
+      "crizotinib",
+      "entrectinib",
+      "lorlatinib",
+      "taletrectinib",
+      "repotrectinib",
+      "zidesamtinib"
+    ],
+    "modes": [
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site",
+      "ATP-site"
+    ],
+    "response": "log10 mutant/native IC50",
+    "censor": {
+      "-1": "upper_bound",
+      "0": "exact",
+      "1": "lower_bound"
+    }
+  },
+  "note": "The 'Wild-type (parental)' row (Ba/F3 CD74-ROS1) is the reference and is renamed WT. The total (not protein-binding-adjusted) IC50 block is used; the unbound block is the same numbers rescaled by one factor per inhibitor, which cancels in the variant-to-reference ratio. Cells are geometric mean x/divide geometric SD (n); the geometric mean is used. All values exact. Clone I1934N/I1934S is one row and is one variant at site 1934."
+}

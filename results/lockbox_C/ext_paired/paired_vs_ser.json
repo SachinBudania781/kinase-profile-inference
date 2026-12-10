@@ -1,0 +1,311 @@
+{
+  "AlignedAddAudit": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 0.4844994305410757,
+    "ci95": [
+      -5.743595224157478,
+      7.1674271341587605
+    ],
+    "p": 0.8754380594652905,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 1.8088591810760444,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 7.09467963979799,
+      "Mologni2015_ALK": -0.9217688985861248,
+      "Nakazawa2025_FLT3": -1.0456539694212754,
+      "Tangpeerachaikul2025_ROS1": -3.189259049626287
+    }
+  },
+  "CovarianceLocalMedian": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 3.1207616985550617,
+    "ci95": [
+      -3.7117527247692568,
+      9.271108473185349
+    ],
+    "p": 0.38520075096423906,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": -0.8274030869379421,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 1.3502819966962776,
+      "Mologni2015_ALK": 13.8047195346617,
+      "Nakazawa2025_FLT3": -2.4147858019872075,
+      "Tangpeerachaikul2025_ROS1": -0.2571689351505242
+    }
+  },
+  "GP": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": -5.40396180118145,
+    "ci95": [
+      -7.9118714679275035,
+      -2.0787106732679344
+    ],
+    "p": 0.0026999900009999,
+    "reading": "method better",
+    "method_gain_vs_xgboost": 7.697320412798571,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": -3.759443460985226,
+      "Mologni2015_ALK": -9.259983606663372,
+      "Nakazawa2025_FLT3": -5.123374741485382,
+      "Tangpeerachaikul2025_ROS1": -3.4730453955918215
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP",
+      "TabPFN"
+    ],
+    "holm_threshold": 0.0125,
+    "holm_reject": true
+  },
+  "KNN": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 27.03695342234853,
+    "ci95": [
+      15.091941159037074,
+      47.91585464810538
+    ],
+    "p": 9.999000099990002e-05,
+    "reading": "SER better",
+    "method_gain_vs_xgboost": -24.74359481073141,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 7.700243515574051,
+      "Mologni2015_ALK": 43.51954945430149,
+      "Nakazawa2025_FLT3": -2.735019686499387,
+      "Tangpeerachaikul2025_ROS1": 59.66304040601797
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP",
+      "TabPFN"
+    ],
+    "holm_threshold": 0.01,
+    "holm_reject": true
+  },
+  "NestedAligned": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": -1.1091906314259066,
+    "ci95": [
+      -8.73024645082908,
+      5.778659981272662
+    ],
+    "p": 0.743466496433349,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 3.402549243043026,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 5.352206947488164,
+      "Mologni2015_ALK": 1.089060627416655,
+      "Nakazawa2025_FLT3": -6.659139411681334,
+      "Tangpeerachaikul2025_ROS1": -4.218890688927111
+    }
+  },
+  "QueryMedian": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 30.084726950629623,
+    "ci95": [
+      17.637033884187808,
+      52.017978023014734
+    ],
+    "p": 9.999000099990002e-05,
+    "reading": "SER better",
+    "method_gain_vs_xgboost": -27.7913683390125,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 7.700243515574051,
+      "Mologni2015_ALK": 43.51954945430149,
+      "Nakazawa2025_FLT3": 1.5459521185723815,
+      "Tangpeerachaikul2025_ROS1": 67.57316271407056
+    }
+  },
+  "RidgeSupports": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 0.623559524757679,
+    "ci95": [
+      -2.9013691937689696,
+      6.651028195531831
+    ],
+    "p": 0.682099990001,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 1.669799086859441,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": -1.2484058517444636,
+      "Mologni2015_ALK": 4.310470932272196,
+      "Nakazawa2025_FLT3": -3.6882955615330295,
+      "Tangpeerachaikul2025_ROS1": 3.120468580036013
+    }
+  },
+  "RidgeTuned": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 2.122174990489973,
+    "ci95": [
+      -2.1509955662838705,
+      6.58518814671982
+    ],
+    "p": 0.3208999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 0.17118362112714747,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 2.470556147607462,
+      "Mologni2015_ALK": 1.9263231628705206,
+      "Nakazawa2025_FLT3": -0.6948086432007206,
+      "Tangpeerachaikul2025_ROS1": 4.786629294682628
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP",
+      "TabPFN"
+    ],
+    "holm_threshold": 0.025,
+    "holm_reject": false
+  },
+  "SAER-7g": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": -3.317582255622492,
+    "ci95": [
+      -10.349115323094887,
+      3.9348193809061
+    ],
+    "p": 0.36517471712024185,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 5.610940867239612,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 2.5742188254539538,
+      "Mologni2015_ALK": -5.075746249316909,
+      "Nakazawa2025_FLT3": -8.11576737858645,
+      "Tangpeerachaikul2025_ROS1": -2.6530342200405634
+    }
+  },
+  "SoftImpute": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": 4.734975232735572,
+    "ci95": [
+      -0.11972589125258966,
+      11.798899781791016
+    ],
+    "p": 0.0556999900009999,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": -2.4416166211184516,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 18.48153744821234,
+      "Mologni2015_ALK": -12.502796235780377,
+      "Nakazawa2025_FLT3": 2.6268551779716613,
+      "Tangpeerachaikul2025_ROS1": 10.33430454053866
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP",
+      "TabPFN"
+    ],
+    "holm_threshold": 0.016666666666666666,
+    "holm_reject": false
+  },
+  "TabPFN": {
+    "available": true,
+    "studies": [
+      "Lin2024_ALK",
+      "Mologni2015_ALK",
+      "Nakazawa2025_FLT3",
+      "Tangpeerachaikul2025_ROS1"
+    ],
+    "ser_minus_method": -0.9882111143035173,
+    "ci95": [
+      -5.4860728419422164,
+      6.054185343074496
+    ],
+    "p": 0.758899990001,
+    "reading": "no clear difference",
+    "method_gain_vs_xgboost": 3.2815697259206376,
+    "ser_gain_vs_xgboost": 2.29335861161712,
+    "per_study_ser_minus_method": {
+      "Lin2024_ALK": 1.3811764457427351,
+      "Mologni2015_ALK": -2.59553098000251,
+      "Nakazawa2025_FLT3": -5.365263356044968,
+      "Tangpeerachaikul2025_ROS1": 2.6267734330906736
+    },
+    "holm_family": [
+      "RidgeTuned",
+      "SoftImpute",
+      "KNN",
+      "GP",
+      "TabPFN"
+    ],
+    "holm_threshold": 0.05,
+    "holm_reject": false
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "seed": 20261112,
+  "methods": [
+    "RidgeTuned",
+    "SoftImpute",
+    "KNN",
+    "GP",
+    "TabPFN"
+  ],
+  "roles": [
+    "lockbox_B"
+  ],
+  "runs": [
+    {
+      "panel": "Mologni2015_ALK",
+      "k": 2,
+      "file": "Mologni2015_ALK_k2_ext_predictions.csv.gz",
+      "episodes": 480,
+      "seconds": 78.7,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    },
+    {
+      "panel": "Mologni2015_ALK",
+      "k": 3,
+      "file": "Mologni2015_ALK_k3_ext_predictions.csv.gz",
+      "episodes": 480,
+      "seconds": 64.9,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    },
+    {
+      "panel": "Nakazawa2025_FLT3",
+      "k": 2,
+      "file": "Nakazawa2025_FLT3_k2_ext_predictions.csv.gz",
+      "episodes": 93,
+      "seconds": 15.4,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    },
+    {
+      "panel": "Tangpeerachaikul2025_ROS1",
+      "k": 2,
+      "file": "Tangpeerachaikul2025_ROS1_k2_ext_predictions.csv.gz",
+      "episodes": 1680,
+      "seconds": 269.9,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    },
+    {
+      "panel": "Tangpeerachaikul2025_ROS1",
+      "k": 3,
+      "file": "Tangpeerachaikul2025_ROS1_k3_ext_predictions.csv.gz",
+      "episodes": 1680,
+      "seconds": 296.4,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    },
+    {
+      "panel": "Lin2024_ALK",
+      "k": 2,
+      "file": "Lin2024_ALK_k2_ext_predictions.csv.gz",
+      "episodes": 2205,
+      "seconds": 523.4,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    },
+    {
+      "panel": "Lin2024_ALK",
+      "k": 3,
+      "file": "Lin2024_ALK_k3_ext_predictions.csv.gz",
+      "episodes": 2940,
+      "seconds": 639.0,
+      "methods": {
+        "RidgeTuned": {
+          "setting": {
+            "lam": 0.01
+          },
+          "fallback_episodes": 0
+        },
+        "SoftImpute": {
+          "setting": {
+            "shrink": 0.02,
+            "rank": 1
+          },
+          "fallback_episodes": 0
+        },
+        "KNN": {
+          "setting": {
+            "K": 20,
+            "agg": "median"
+          },
+          "fallback_episodes": 0
+        },
+        "GP": {
+          "setting": {
+            "length": 1.0,
+            "noise": 2.0,
+            "linear": 1.0
+          },
+          "fallback_episodes": 0
+        },
+        "TabPFN": {
+          "setting": {
+            "context_cap": 2000,
+            "tuned": false
+          },
+          "fallback_episodes": 0
+        }
+      }
+    }
+  ],
+  "settings": {
+    "RidgeTuned": {
+      "lam": 0.01
+    },
+    "SoftImpute": {
+      "shrink": 0.02,
+      "rank": 1
+    },
+    "KNN": {
+      "K": 20,
+      "agg": "median"
+    },
+    "GP": {
+      "length": 1.0,
+      "noise": 2.0,
+      "linear": 1.0
+    },
+    "TabPFN": {
+      "context_cap": 2000,
+      "tuned": false
+    }
+  },
+  "predictions_sha256": "e9bf6930727d7917e4d5c4aa07b6b527b65afae2ec9669d07180926999f41a1c"
+}

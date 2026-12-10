@@ -1,0 +1,32 @@
+{
+  "study": "Nakazawa2025_FLT3",
+  "kinase": "FLT3",
+  "source": {
+    "citation": "Nakazawa et al. 2025, Anti-Tumor Effects of Gilteritinib on FLT3 Mutations: Insights into Resistance. OncoTargets and Therapy",
+    "doi": "10.2147/OTT.S479519",
+    "pmcid": "PMC11974573",
+    "table": "Table 1: Inhibitory effect of gilteritinib, quizartinib and midostaurin on the growth of Ba/F3 cells expressing mutated FLT3 (IC50 nM, 95% CI)",
+    "assay": "Ba/F3 cell growth; FLT3 mutants",
+    "licence": "Dove Medical Press licence (CC BY-NC)"
+  },
+  "ser": {
+    "table": "SER_responses.csv",
+    "drugs": [
+      "gilteritinib",
+      "quizartinib",
+      "midostaurin"
+    ],
+    "modes": [
+      "type I",
+      "type II",
+      "type I"
+    ],
+    "response": "log10 mutant/native IC50",
+    "censor": {
+      "-1": "upper_bound",
+      "0": "exact",
+      "1": "lower_bound"
+    }
+  },
+  "note": "No wild-type row: the reference is FLT3-ITD, the first row of the table, and each variant is scaled by it. Cells are IC50 with 95% CI; the point estimate is used. All values exact. Binding-mode labels follow the standard type I (DFG-in) and type II (DFG-out) classification. Mixed names are kept as printed (D835L+K, I836L+D, F590G/Y591D, F590 D593delinsLY, E598/Y599del) and take the first-listed position."
+}

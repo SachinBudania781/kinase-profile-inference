@@ -1,0 +1,36 @@
+{
+  "seed": 20261112,
+  "methods": [
+    "XGBoost",
+    "SAER-7g",
+    "AlignedAddAudit",
+    "NestedAligned",
+    "CovarianceLocalMedian",
+    "SER",
+    "QueryMedian",
+    "RidgeSupports"
+  ],
+  "roles": [
+    "lockbox_B"
+  ],
+  "runs": [
+    {
+      "file": "Tangpeerachaikul2025_ROS1_k2_predictions.csv.gz",
+      "episodes": 1680,
+      "panel": "Tangpeerachaikul2025_ROS1",
+      "k": 2,
+      "seconds": 3598.1,
+      "failures": {}
+    },
+    {
+      "file": "Tangpeerachaikul2025_ROS1_k3_predictions.csv.gz",
+      "episodes": 1680,
+      "panel": "Tangpeerachaikul2025_ROS1",
+      "k": 3,
+      "seconds": 1006.1,
+      "failures": {}
+    }
+  ],
+  "errors": [],
+  "predictions_sha256": "78ebd101015dcd77b404583c51ff4362cf300ab60faefc502cc28016dca5e809"
+}

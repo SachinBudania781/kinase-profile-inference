@@ -1,0 +1,36 @@
+{
+  "seed": 20261112,
+  "methods": [
+    "XGBoost",
+    "SAER-7g",
+    "AlignedAddAudit",
+    "NestedAligned",
+    "CovarianceLocalMedian",
+    "SER",
+    "QueryMedian",
+    "RidgeSupports"
+  ],
+  "roles": [
+    "lockbox_B"
+  ],
+  "runs": [
+    {
+      "file": "Lin2024_ALK_k2_predictions.csv.gz",
+      "episodes": 2205,
+      "panel": "Lin2024_ALK",
+      "k": 2,
+      "seconds": 3403.6,
+      "failures": {}
+    },
+    {
+      "file": "Lin2024_ALK_k3_predictions.csv.gz",
+      "episodes": 2940,
+      "panel": "Lin2024_ALK",
+      "k": 3,
+      "seconds": 1119.7,
+      "failures": {}
+    }
+  ],
+  "errors": [],
+  "predictions_sha256": "0b57fb9fe59e4e9934b67c6979470aedcd08bd3a5e2650a8e848e29d58766ff6"
+}
