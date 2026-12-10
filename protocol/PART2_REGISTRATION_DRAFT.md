@@ -18,7 +18,7 @@ Looks taken at the Lockbox C tables before this text: counts, recounting each re
 
 ## 2. The four panels and their hashes
 
-Rules for admission (C1 to C7) are in `protocol/AMENDMENT_2026-12-06_LOCKBOX_C.md` (commit b55c06d, committed before any Lockbox C file was downloaded). Admitted and not admitted candidates, with reasons: `protocol/LOCKBOX_C_INCLUSION_2026-12-06.md`. Build record: `protocol/LOCKBOX_C_BUILD_2026-12-06.md` (commit 6128586).
+Rules for admission (C1 to C7) are in `protocol/AMENDMENT_2026-12-06_LOCKBOX_C.md` (commit b55c06d, committed before any Lockbox C file was downloaded; SHA-256 `1afe46e5ae483fcd0f46a94d51d3cf20a5ab197efa0124c6cc8ff0e00b8764cb`). Admitted and not admitted candidates, with reasons: `protocol/LOCKBOX_C_INCLUSION_2026-12-06.md` (SHA-256 `98bbe8965e862ce0a0524647bff009a9589608f6783d2ef5fd46c85adfbc60e2`). Build record: `protocol/LOCKBOX_C_BUILD_2026-12-06.md` (commit 6128586; SHA-256 `f708314215b233172f76029fdc8576e0597d583f6259887452fe8b8441bff7e8`).
 
 | Panel | Variants | Residue sites | Inhibitors | Episodes k = 2 | Episodes k = 3 |
 | --- | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ Rules for the run: the frozen and extension code are not changed. A run that sto
 
 ## 8. Timeline
 
-Candidate list closed 12 Dec 2026. This registration: 15 Dec 2026. A first rehearsal of the same command chain, on one Lockbox B panel (Takei2025_ALK, both budgets; already scored and public), was done on 6 Dec 2026 (disclosure 7); a second rehearsal of the same chain on the same panel on 16 Dec 2026. The Lockbox C run and scoring: 17 Dec 2026. Results are reported whatever they are.
+The amendment planned: candidate list closed 12 Dec 2026, registration 15 Dec, scoring 17 Dec. The work was done earlier and these dates were moved up; nothing else was changed. The candidate list is closed on the registration date given at the top of this text (rule C7 allows additions only until 12 Dec; none was added after the inclusion record of 6 Dec, which lists four admitted and four not admitted candidates). This registration: the date at the top of this text. The Lockbox C run and scoring follow after it, on the same or the next day, with the commands of section 7. A rehearsal of the same command chain, on one Lockbox B panel (Takei2025_ALK, both budgets; already scored and public), was done on 6 Dec 2026 (disclosure 7). Immediately before the run these checks are made and their output kept: the tag `freeze-lockbox-c` exists, the working tree has no uncommitted change, and no code file, registry or record named in sections 3 and 6 differs from the tag (`git diff freeze-lockbox-c --stat` lists at most added files); `integrity.py verify` passes with `protocol/integrity_record_lockbox_C.json`; `ext/run_ext.py check` passes with `protocol/ext_integrity_record.json`; the package versions equal those of section 7. Results are reported whatever they are.
 
 ## 9. Disclosures
 
@@ -105,3 +105,4 @@ Candidate list closed 12 Dec 2026. This registration: 15 Dec 2026. A first rehea
 5. Four panels is a small sample; intervals are wide. Nakazawa has one budget (k = 2).
 6. Corrections already recorded: `protocol/ERRATA_2026-12.md` (two entries).
 7. Rehearsal on Lockbox B, 6 Dec 2026 (IST), after the extension tag `freeze-ext-2026-12-06` and before this registration. To test the run path, the frozen methods were run on Takei2025_ALK k = 3 in two environments (the 24 Nov prediction file was reproduced byte for byte in `.venv`; section 7), and then the whole chain of section 7 was run once on Takei2025_ALK, both budgets, in folder `runs/rehearsal_chain` (not committed): the five further comparators, merge, evaluator, comparator table, the Lockbox C scoring script in partial mode, and the environment records. This is the post hoc Lockbox B run that the addendum allows after the tag; no setting, rule or code was changed after it, and the post hoc Lockbox A and B tables will repeat these Takei numbers. The results were seen: on Takei2025_ALK the gains over XGBoost were SER 28.32%, RidgeSupports 28.91%, GP 31.22%, RidgeTuned 26.54%, TabPFN 20.58%, KNN 11.32%, SoftImpute 10.51%. No model of any kind has touched any Lockbox C panel.
+8. Dates moved up. The amendment planned registration on 15 Dec and scoring on 17 Dec 2026; both were moved earlier by the author because the code, records and checks were ready. This changes no rule, panel, method or reading.
